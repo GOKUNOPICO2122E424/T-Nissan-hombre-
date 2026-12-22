@@ -1,0 +1,628 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>T-Niss Mens</title>
+<meta name="claude:search" content="Catálogo de tienda de guayos, tenis y accesorios para hombre con estilo urbano streetwear en blanco y negro y detalles de Navidad. Filtros por categoría, galería de fotos por producto, tallas y botón de pedido por WhatsApp. Productos y reseñas de ejemplo para reemplazar.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,700;1,800;1,900&family=Archivo:wght@400;500;700&display=swap">
+<style>html,body{margin:0}
+/* Layout: banda de anuncio, cabecera negra con logo, hero tipográfico gigante, grilla de producto en blanco, bloque negro de reseñas. Nieve sutil sobre todo. */
+:root{
+  --ink:#0a0a0a; --paper:#ffffff; --smoke:#f1f1ef; --line:#d9d9d6; --mute:#6b6b68; --snow:#ffffff;
+  --display:'Barlow Condensed','Arial Narrow',Impact,sans-serif;
+  --body:'Archivo',system-ui,Arial,sans-serif;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:15px;line-height:1.5;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto}
+.bleed{margin-left:calc(-1*max(16px,env(safe-area-inset-left,0px)));margin-right:calc(-1*max(16px,env(safe-area-inset-right,0px)));
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:5}
+.promo{background:var(--paper);color:var(--ink);border-bottom:1px solid var(--ink);font-family:var(--display);font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:14px;text-align:center;padding-block:8px}
+header.top{background:var(--ink);color:var(--paper);position:sticky;top:env(safe-area-inset-top,0px);z-index:20}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--ink);z-index:30}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:12px}
+.logo{display:inline-flex;flex-direction:column;align-items:stretch;line-height:1;text-decoration:none;color:inherit;width:max-content}
+.logo img{display:block;height:46px;width:auto;aspect-ratio:298/133}
+.logo .lsub{font-family:var(--display);font-style:italic;font-weight:700;text-transform:uppercase;font-size:15px;letter-spacing:.55em;margin-right:-.55em;text-align:center;margin-top:3px;padding-left:.55em}
+footer .logo img{filter:invert(1);height:56px}
+footer .logo .lsub{font-size:18px}
+nav.cats{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.chip{font-family:var(--display);font-weight:700;text-transform:uppercase;letter-spacing:.1em;font-size:15px;background:transparent;color:inherit;border:1px solid currentColor;padding:6px 14px;cursor:pointer;border-radius:0}
+.chip:hover{background:var(--smoke);color:var(--ink)}
+header .chip[aria-pressed=true]{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.chip:focus-visible,.btn:focus-visible,.icon:focus-visible{outline:3px solid #888;outline-offset:2px}
+.hero{background:var(--ink);color:var(--paper);padding-block:clamp(36px,7vw,84px) clamp(28px,5vw,56px);overflow:hidden;position:relative}
+.hero h1{font-family:var(--display);font-style:italic;font-weight:900;text-transform:uppercase;font-size:clamp(56px,11vw,128px);line-height:.84;margin:0;letter-spacing:-.01em;text-wrap:balance}
+.hero h1 em{font-style:italic;-webkit-text-stroke:2px var(--paper);color:transparent}
+.hero p{max-width:46ch;color:#cfcfcb;margin:20px 0 24px}
+.btn{display:inline-block;font-family:var(--display);font-weight:700;text-transform:uppercase;letter-spacing:.12em;font-size:18px;padding:12px 26px;border:2px solid var(--ink);background:var(--ink);color:var(--paper);text-decoration:none;cursor:pointer;border-radius:0}
+.btn.inv{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+.btn.ghost{background:transparent;color:inherit;border-color:currentColor}
+.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 #888}
+
+.hero-grid{display:grid;gap:36px;align-items:center}
+.hero-copy{min-width:0}
+.sticker{display:inline-block;background:var(--paper);color:var(--ink);font-family:var(--display);font-style:italic;font-weight:900;text-transform:uppercase;letter-spacing:.12em;font-size:17px;padding:4px 14px;transform:rotate(-3deg);margin-bottom:16px;box-shadow:4px 4px 0 #6b6b68}
+.collage{position:relative;width:100%;max-width:520px;aspect-ratio:1/1;margin-inline:auto;min-width:0}
+.cp{position:absolute;margin:0;background:#fff;padding:8px 8px 22px;box-shadow:0 14px 30px rgba(0,0,0,.55)}
+.cp::before{content:"";position:absolute;top:-10px;left:50%;width:70px;height:20px;margin-left:-35px;background:rgba(255,255,255,.55);border:1px solid rgba(0,0,0,.15);transform:rotate(-3deg)}
+.cp img{display:block;width:100%;aspect-ratio:1/1;object-fit:contain;background:#fff}
+.cp img.fallback{object-fit:cover}
+.c1{width:56%;left:0;top:6%;transform:rotate(-7deg);z-index:2}
+.c2{width:50%;right:0;top:0;transform:rotate(6deg);z-index:1}
+.c3{width:52%;left:24%;bottom:0;transform:rotate(-2deg);z-index:3}
+.badge{position:absolute;right:-2%;bottom:6%;width:34%;z-index:4;filter:drop-shadow(0 6px 14px rgba(0,0,0,.5))}
+.spin{transform-origin:100px 100px;animation:spin 18s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.1fr .9fr}}
+@media(prefers-reduced-motion:reduce){.spin{animation:none}}
+.wa-round{width:62px;height:62px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.4);text-decoration:none}
+.wa-round:hover{background:#1ebe5b}
+.wa-round::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25D366;animation:wapulse 2.2s ease-out infinite}
+@keyframes wapulse{from{transform:scale(1);opacity:.7}to{transform:scale(1.45);opacity:0}}
+@media(prefers-reduced-motion:reduce){.wa-round::after{animation:none;display:none}}
+#pre{position:fixed;inset:0;z-index:300;background:var(--ink);color:var(--paper);display:grid;place-items:center;transition:opacity .5s ease,visibility .5s ease}
+#pre.out{opacity:0;visibility:hidden}
+.pre-in{display:grid;justify-items:center;gap:22px;width:min(270px,70vw)}
+.pre-in img{width:100%;height:auto;animation:prein .7s cubic-bezier(.2,.8,.2,1) both}
+.pre-in .lsub{font-family:var(--display);font-style:italic;font-weight:700;text-transform:uppercase;font-size:20px;letter-spacing:.55em;margin:-14px -.55em 0 0}
+.pre-bar{width:100%;height:8px;background:#2a2a2a;border-radius:99px;overflow:hidden}
+.pre-bar i{display:block;height:100%;width:100%;border-radius:99px;background:var(--paper);transform:translateX(-100%);animation:preload 2.5s ease-in-out forwards}
+.pre-in p{margin:0;font-family:var(--display);font-style:italic;font-weight:800;text-transform:uppercase;letter-spacing:.12em;font-size:1.15rem;text-align:center}
+@keyframes prein{from{opacity:0;transform:scale(.9)}to{opacity:1;transform:none}}
+@keyframes preload{to{transform:none}}
+@media(prefers-reduced-motion:reduce){.pre-in img{animation:none}.pre-bar i{animation:none;transform:none}#pre{transition-duration:.01s}}
+
+/* ===== movimiento ===== */
+html{scroll-behavior:smooth}
+header.top{transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+header.top.away{transform:translateY(-110%)}
+.bagbtn{position:relative;width:46px;height:46px;display:grid;place-items:center;background:transparent;border:0;color:inherit;cursor:pointer}
+.bagn{position:absolute;top:2px;right:0;min-width:20px;height:20px;border-radius:10px;background:var(--paper);color:var(--ink);font-size:12px;font-weight:700;display:grid;place-items:center;padding:0 5px}
+.bagbtn.bump{animation:bump .45s}
+@keyframes bump{30%{transform:scale(1.25) rotate(-8deg)}60%{transform:scale(.95)}}
+.ln{display:block;overflow:hidden;padding-bottom:.04em}
+.ln>span{display:block;transform:translateY(112%)}
+body.go .ln>span{animation:lnup .9s cubic-bezier(.2,.8,.2,1) both}
+body.go .ln:nth-child(2)>span{animation-delay:.12s}
+body.go .ln:nth-child(3)>span{animation-delay:.24s}
+@keyframes lnup{from{transform:translateY(112%)}to{transform:none}}
+.hero-copy .sticker,.hero-copy p,.hero-copy .btn{transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+body:not(.go) .hero-copy .sticker,body:not(.go) .hero-copy p,body:not(.go) .hero-copy .btn{transform:translateY(18px)}
+.cp{translate:var(--tx,0px) var(--ty,0px);transition:translate .25s ease-out}
+body.go .cp{animation:cpin .9s cubic-bezier(.2,.8,.2,1) both}
+body.go .c2{animation-delay:.12s}body.go .c3{animation-delay:.24s}
+@keyframes cpin{from{translate:0 60px}to{translate:var(--tx,0px) var(--ty,0px)}}
+.tape.rev{background:var(--ink);color:var(--paper);border-top:0}
+.tape.rev div{animation-direction:reverse;animation-duration:38s}
+.tape:hover div{animation-play-state:paused}
+[data-r]{transform:translateY(34px);transition:transform .9s cubic-bezier(.2,.8,.2,1)}
+[data-r].in{transform:none}
+.btn{position:relative;overflow:hidden;isolation:isolate;transition:color .3s,transform .2s,box-shadow .2s}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--paper);transform:translateX(-101%);transition:transform .38s cubic-bezier(.2,.8,.2,1)}
+.btn:hover::before{transform:none}
+.btn:hover{color:var(--ink)}
+.btn.inv::before{background:var(--ink)}
+.btn.inv:hover{color:var(--paper)}
+.sheet .btn.ghost:hover,.dark .btn.inv:hover{color:var(--paper)}
+.sheet .btn.ghost::before{background:var(--ink)}
+.sheet .btn.ghost:hover{color:var(--paper)}
+.sheet .btn:not(.ghost)::before{background:#fff}
+.sheet .btn:not(.ghost):hover{color:var(--ink)}
+.card{transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.card:hover{transform:translateY(-4px)}
+.ph .alt{position:absolute;inset:0;opacity:0;transition:opacity .45s}
+.card:hover .ph .alt{opacity:1}
+.ph img:not(.alt){transition:transform .7s cubic-bezier(.2,.8,.2,1)}
+.card:hover .ph img:not(.alt){transform:scale(1.06)}
+.qv{position:absolute;left:0;right:0;bottom:0;background:var(--ink);color:var(--paper);font-family:var(--display);font-weight:700;text-transform:uppercase;letter-spacing:.14em;text-align:center;padding:8px;transform:translateY(101%);transition:transform .35s cubic-bezier(.2,.8,.2,1)}
+.card:hover .qv,.card:focus-visible .qv{transform:none}
+@media(hover:none){.qv{display:none}}
+.grid.anim .card.new{animation:cardin .6s cubic-bezier(.2,.8,.2,1) both;animation-delay:calc(var(--i,0)*45ms)}
+@keyframes cardin{from{transform:translateY(26px) scale(.97);opacity:0}to{transform:none;opacity:1}}
+.card h3{transition:letter-spacing .35s}
+.card:hover h3{letter-spacing:.06em}
+.chip{transition:background .25s,color .25s,transform .2s}
+.chip:active{transform:scale(.95)}
+.modal:not([hidden]){animation:mfade .3s both}
+.modal:not([hidden]) .sheet{animation:sheetin .5s cubic-bezier(.2,.8,.2,1) both}
+@keyframes mfade{from{opacity:0}to{opacity:1}}
+@keyframes sheetin{from{transform:translateY(50px) scale(.98);opacity:0}to{transform:none;opacity:1}}
+.slide img{animation:imgin .5s both}
+@keyframes imgin{from{opacity:.0;transform:scale(1.04)}to{opacity:1;transform:none}}
+.man{padding-block:60px 28px}
+.manifesto{font-family:var(--display);font-style:italic;font-weight:900;text-transform:uppercase;font-size:clamp(30px,6.2vw,72px);line-height:.98;margin:0 0 34px;max-width:19em}
+.manifesto .w{color:#bdbdb8;transition:color .5s}
+.manifesto .w.on{color:var(--ink)}
+.perks{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));border:1px solid var(--ink)}
+.perks div{padding:16px 18px;border-right:1px solid var(--ink);margin-right:-1px;font-size:14px}
+.perks b{display:block;font-family:var(--display);font-style:italic;text-transform:uppercase;letter-spacing:.08em;font-size:20px}
+.promo .dot{display:inline-block;width:9px;height:9px;border-radius:50%;background:#1fbf5c;margin-right:7px;animation:blink 1.6s infinite}
+.promo .dot.off{background:#b00020;animation:none}
+@keyframes blink{50%{opacity:.25}}
+.bagov{position:fixed;inset:0;z-index:60}
+.bscrim{position:absolute;inset:0;background:rgba(0,0,0,.6);animation:mfade .3s both}
+.bagp{position:absolute;top:0;right:0;bottom:0;width:min(420px,100%);background:var(--paper);color:var(--ink);display:flex;flex-direction:column;padding-top:env(safe-area-inset-top,0px);animation:drawer .45s cubic-bezier(.2,.8,.2,1) both}
+@keyframes drawer{from{transform:translateX(100%)}to{transform:none}}
+.bagh{display:flex;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:2px solid var(--ink)}
+.bagh h3{margin:0;font-family:var(--display);font-style:italic;font-weight:900;text-transform:uppercase;font-size:32px}
+.bx{background:none;border:0;font-size:30px;line-height:1;cursor:pointer;color:var(--ink);width:44px;height:44px}
+.bagl{flex:1;overflow:auto;padding:6px 18px}
+.bi{display:grid;grid-template-columns:64px 1fr auto;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);align-items:center}
+.bi img{width:64px;height:64px;object-fit:contain;background:#fff;border:1px solid var(--line)}
+.bi b{font-family:var(--display);text-transform:uppercase;font-size:18px;line-height:1.05;display:block}
+.bi small{color:var(--mute);display:block}
+.qty{display:inline-flex;border:1px solid var(--ink);margin-top:6px}
+.qty button{width:32px;height:32px;background:var(--paper);border:0;font-size:18px;cursor:pointer;color:var(--ink)}
+.qty span{min-width:30px;text-align:center;line-height:32px;font-weight:700}
+.bi .pr{text-align:right;font-family:var(--display);font-weight:800;font-size:19px;font-variant-numeric:tabular-nums}
+.bi .rm{background:none;border:0;color:var(--mute);text-decoration:underline;cursor:pointer;font-size:12px;display:block;margin-left:auto}
+.bagempty{padding:40px 6px;color:var(--mute)}
+.bagf{border-top:2px solid var(--ink);padding:14px 18px calc(16px + env(safe-area-inset-bottom,0px));display:grid;gap:10px;max-height:62vh;overflow:auto}
+.bagt{display:flex;justify-content:space-between;align-items:baseline}
+.bagt b{font-family:var(--display);font-style:italic;font-weight:900;font-size:32px}
+.bfield{display:grid;gap:3px;font-size:13px;font-weight:600}
+.bfield input,.bfield select{font:inherit;padding:9px 10px;border:1px solid var(--ink);background:var(--paper);color:var(--ink);border-radius:0;width:100%}
+.bclear{background:none;border:0;text-decoration:underline;color:var(--mute);cursor:pointer;justify-self:center}
+.toast{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(92px + env(safe-area-inset-bottom,0px));z-index:70;background:var(--ink);color:var(--paper);padding:10px 18px;font-weight:600;max-width:calc(100vw - 32px);animation:toast .35s both}
+@keyframes toast{from{transform:translate(-50%,16px);opacity:0}to{transform:translate(-50%,0);opacity:1}}
+@media(prefers-reduced-motion:reduce){[data-r],.ln>span{transform:none!important}.ln>span{animation:none!important}.grid.anim .card.new,.modal:not([hidden]) .sheet,.bagp,.slide img{animation:none}.qv,.card,.btn::before{transition:none}}
+.tape{background:var(--paper);color:var(--ink);border-block:2px solid var(--ink);overflow:hidden;white-space:nowrap}
+.tape div{display:inline-block;padding-block:8px;font-family:var(--display);font-weight:800;text-transform:uppercase;letter-spacing:.14em;font-size:18px;animation:run 30s linear infinite}
+@keyframes run{to{transform:translateX(-50%)}}
+section{padding-block:44px}
+h2{font-family:var(--display);font-style:italic;font-weight:900;text-transform:uppercase;font-size:clamp(36px,6vw,64px);line-height:.9;margin:0 0 6px}
+.sub{color:var(--mute);margin:0 0 22px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:22px}
+.tools .chip{color:var(--ink)}
+.tools .chip[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.tools input{flex:1;min-width:160px;font:inherit;padding:8px 12px;border:1px solid var(--ink);background:var(--paper);color:var(--ink);border-radius:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:22px 16px}
+.card{display:flex;flex-direction:column;min-width:0;text-align:left;background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer}
+.ph{aspect-ratio:1/1;background:var(--smoke);position:relative;overflow:hidden;border:1px solid var(--line)}
+.ph img,.slide img{width:100%;height:100%;object-fit:contain;background:#fff;display:block}
+.ph img.fallback,.slide img.fallback{object-fit:cover}
+.card:hover .ph{border-color:var(--ink)}
+.tag{position:absolute;top:8px;left:8px;background:var(--ink);color:var(--paper);font-family:var(--display);font-weight:700;letter-spacing:.1em;text-transform:uppercase;font-size:13px;padding:2px 8px}
+.ex{position:absolute;bottom:8px;right:8px;background:var(--paper);border:1px solid var(--ink);font-size:10px;letter-spacing:.1em;text-transform:uppercase;padding:1px 6px}
+.card h3{font-family:var(--display);font-weight:700;text-transform:uppercase;font-size:21px;line-height:1.05;margin:10px 0 2px;letter-spacing:.02em}
+.card .cat{font-size:12px;color:var(--mute);text-transform:uppercase;letter-spacing:.1em}
+.price{font-family:var(--display);font-weight:800;font-size:22px;margin-top:4px;font-variant-numeric:tabular-nums}
+.price s{color:var(--mute);font-weight:500;font-size:16px;margin-left:6px}
+.empty{padding:40px 0;color:var(--mute)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0;border:1px solid var(--ink)}
+.steps div{padding:18px;border-right:1px solid var(--ink);border-bottom:1px solid var(--ink);margin:0 -1px -1px 0}
+.steps b{font-family:var(--display);text-transform:uppercase;font-size:22px;display:block;letter-spacing:.04em}
+.dark{background:var(--ink);color:var(--paper)}
+.dark .sub{color:#aaa}
+.revs{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.rev{border:1px solid #444;padding:18px;position:relative;min-width:0}
+.rev .st{letter-spacing:.2em;font-size:16px}
+.rev p{margin:10px 0}
+.rev .who{font-family:var(--display);text-transform:uppercase;letter-spacing:.1em;font-weight:700}
+.rev .badge{position:absolute;top:10px;right:10px;font-size:10px;letter-spacing:.1em;text-transform:uppercase;border:1px solid #888;color:#bbb;padding:1px 6px}
+footer{padding-block:34px;border-top:1px solid var(--ink)}
+footer .row{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center}
+.fine{color:var(--mute);font-size:12px}
+.wa-float{position:fixed;right:max(16px,env(safe-area-inset-right,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));z-index:15}
+/* modal */
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.72);z-index:40;display:flex;align-items:flex-end;justify-content:center;padding:0}
+.sheet{background:var(--paper);width:100%;max-width:980px;max-height:94vh;overflow:auto;display:grid;grid-template-columns:1.1fr 1fr;position:relative}
+.gal{min-width:0;position:relative;background:var(--smoke)}
+.slides{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.slides::-webkit-scrollbar{display:none}
+.slide{flex:0 0 100%;min-width:0;scroll-snap-align:start;aspect-ratio:1/1}
+.gnav{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;background:var(--ink);color:var(--paper);border:0;font-size:20px;cursor:pointer}
+.gnav.l{left:8px}.gnav.r{right:8px}
+.dots{display:flex;gap:6px;justify-content:center;padding:8px}
+.dots i{width:22px;height:4px;background:var(--line)}
+.dots i.on{background:var(--ink)}
+.info{padding:24px;min-width:0}
+.info h3{font-family:var(--display);font-style:italic;font-weight:900;text-transform:uppercase;font-size:clamp(32px,5vw,46px);line-height:.92;margin:0 0 8px}
+.sizes{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 18px}
+.sizes button{min-width:46px;padding:8px 0;border:1px solid var(--ink);background:var(--paper);color:var(--ink);font:inherit;font-weight:700;cursor:pointer;border-radius:0}
+.sizes button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+.label{font-family:var(--display);text-transform:uppercase;letter-spacing:.14em;font-weight:700;font-size:14px}
+.close{position:absolute;top:10px;right:10px;z-index:3;width:40px;height:40px;background:var(--paper);border:2px solid var(--ink);font-size:20px;cursor:pointer;color:var(--ink)}
+.hint{font-size:13px;color:#b00020;min-height:1.3em}
+@media(max-width:720px){.sheet{grid-template-columns:1fr}.bar{flex-wrap:wrap}nav.cats{justify-content:flex-start}.modal{align-items:flex-end}}
+@media(prefers-reduced-motion:reduce){.tape div{animation:none}.btn:hover{transform:none}}
+</style>
+
+</head>
+<body>
+<canvas id="snow" aria-hidden="true"></canvas>
+<div id="pre" aria-hidden="true"><div class="pre-in"><img id="preLogo" alt=""><span class="lsub">Mens</span><div class="pre-bar"><i></i></div><p>Preparando tu Navidad 🎄</p></div></div>
+
+<div class="promo bleed" id="promo"></div>
+
+<header class="top bleed">
+  <div class="wrap bar">
+    <a class="logo" href="#" aria-label="T-Niss Mens, inicio" id="logo"><img src="data:image/webp;base64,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" alt="T-NISS"><span class="lsub">Mens</span></a>
+    <nav class="cats" id="topcats" aria-label="Categorías"></nav>
+    <button class="bagbtn" id="bagBtn" aria-label="Abrir bolsa"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="M5 8h14l-1 12H6L5 8z"/><path d="M9 8V6a3 3 0 016 0v2"/></svg><span class="bagn" id="bagN">0</span></button>
+  </div>
+</header>
+
+<main>
+  <div class="hero bleed">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <div class="sticker">Liquidación de Navidad</div>
+        <h1><span class="ln"><span>Calle</span></span><span class="ln"><span><em>de</em></span></span><span class="ln"><span>navidad</span></span></h1>
+        <p>Los tenis de moda para hombre en promoción y liquidación, hasta agotar existencias. Estilo urbano, envío a toda Colombia y pedido directo por WhatsApp.</p>
+        <a class="btn inv" href="#catalogo">Ver catálogo</a>
+        <a class="btn ghost" id="heroWa" href="#" target="_blank" rel="noopener" style="margin-left:8px">Escríbenos</a>
+      </div>
+      <div class="collage" id="collage" aria-hidden="true">
+        <figure class="cp c1"><img id="hc1" alt=""></figure>
+        <figure class="cp c2"><img id="hc2" alt=""></figure>
+        <figure class="cp c3"><img id="hc3" alt=""></figure>
+        <svg class="badge" viewBox="0 0 200 200" aria-hidden="true"><defs><path id="circ" d="M100 100 m-74 0 a74 74 0 1 1 148 0 a74 74 0 1 1 -148 0"/></defs>
+          <circle cx="100" cy="100" r="98" fill="#fff" stroke="#0a0a0a" stroke-width="3"/>
+          <g class="spin"><text font-family="Barlow Condensed,Arial Narrow,Impact,sans-serif" font-weight="800" font-style="italic" font-size="17" letter-spacing="2.2" fill="#0a0a0a"><textPath href="#circ">LIQUIDACIÓN ✦ NAVIDAD ✦ LIQUIDACIÓN ✦ NAVIDAD ✦</textPath></text></g>
+          <text x="100" y="96" text-anchor="middle" font-family="Barlow Condensed,Arial Narrow,Impact,sans-serif" font-weight="900" font-style="italic" font-size="18" fill="#0a0a0a">DESDE</text>
+          <text x="100" y="122" text-anchor="middle" font-family="Barlow Condensed,Arial Narrow,Impact,sans-serif" font-weight="900" font-style="italic" font-size="27" fill="#0a0a0a">$195.000</text>
+        </svg>
+      </div>
+    </div>
+  </div>
+  <div class="tape bleed" aria-hidden="true"><div id="tape"></div></div>
+  <div class="tape rev bleed" aria-hidden="true"><div id="tape2"></div></div>
+
+  <section id="catalogo" class="wrap">
+    <h2 data-r>Catálogo hombre</h2>
+    <p class="sub">Toca un producto para ver todas sus fotos, elegir talla y pedirlo por WhatsApp.</p>
+    <div class="tools">
+      <div id="filters" style="display:flex;gap:6px;flex-wrap:wrap"></div>
+      <input id="q" type="search" placeholder="Buscar modelo" aria-label="Buscar modelo">
+    </div>
+    <div class="fine" id="count" style="margin:-8px 0 14px"></div>
+    <div class="grid" id="grid"></div>
+    <p style="text-align:center;margin-top:26px"><button class="btn ghost" id="more" hidden style="color:var(--ink)">Ver más modelos</button></p>
+    <div class="empty" id="empty" hidden>No hay productos con ese filtro. Prueba con otra categoría.</div>
+  </section>
+
+  <section class="wrap man" id="manifiesto">
+    <p class="manifesto" id="manifesto">Calle, estilo y Navidad. Tenis de moda para el que camina distinto. Elige tu talla, escríbenos y te lo enviamos a donde estés.</p>
+    <div class="perks">
+      <div data-r><b>Envíos</b>A toda Colombia</div>
+      <div data-r><b>Pago</b>Transferencia o contraentrega</div>
+      <div data-r><b>Pedido</b>Directo por WhatsApp</div>
+      <div data-r><b>Horario</b><span id="hoursTxt"></span></div>
+    </div>
+  </section>
+
+  <section class="wrap" style="padding-top:0">
+    <h2 data-r>Cómo pedir</h2>
+    <p class="sub">Compras directo con nosotros, sin crear cuenta.</p>
+    <div class="steps" data-r>
+      <div><b>Elige</b>Escoge modelo y talla en el catálogo.</div>
+      <div><b>Escríbenos</b>El mensaje sale listo por WhatsApp.</div>
+      <div><b>Paga</b>Transferencia o contraentrega, según tu ciudad.</div>
+      <div><b>Recibe</b>Enviamos a todo el país.</div>
+    </div>
+  </section>
+
+  <div class="dark bleed">
+    <section class="wrap">
+      <h2 data-r>Clientes en la calle</h2>
+      <p class="sub">Reseñas de quienes ya compraron en T-Niss.</p>
+      <div class="revs" id="revs" data-r></div>
+      <p style="margin-top:22px"><a class="btn inv" id="revWa" href="#" target="_blank" rel="noopener">Envíanos tu foto y tu opinión</a></p>
+    </section>
+  </div>
+</main>
+
+<footer class="bleed">
+  <div class="wrap row">
+    <div class="logo" style="color:var(--ink)"><img src="data:image/webp;base64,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" alt="T-NISS"><span class="lsub">Mens</span></div>
+    <div>
+      <a href="https://www.instagram.com/t_niss.col" target="_blank" rel="noopener">@t_niss.col</a> ·
+      WhatsApp <span id="waText"></span>
+    </div>
+    <div class="fine">© T-Niss. Feliz Navidad.</div>
+  </div>
+</footer>
+
+<a class="wa-float wa-round" id="waFloat" href="#" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp"><svg viewBox="0 0 24 24" width="34" height="34" fill="#fff" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.3-.15-1.263-.465-2.403-1.485-.888-.795-1.484-1.77-1.66-2.07-.174-.3-.019-.465.13-.615.136-.135.301-.345.451-.52.146-.181.194-.301.297-.497.1-.21.05-.375-.025-.524-.075-.15-.672-1.62-.922-2.206-.24-.584-.487-.51-.672-.51-.172-.015-.371-.015-.571-.015-.2 0-.523.074-.797.359-.273.3-1.045 1.02-1.045 2.475s1.07 2.865 1.219 3.075c.149.18 2.095 3.195 5.076 4.483.709.3 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg></a>
+
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="sheet">
+    <button class="close" id="mClose" aria-label="Cerrar">×</button>
+    <div class="gal">
+      <div class="slides" id="mSlides"></div>
+      <button class="gnav l" id="gPrev" aria-label="Foto anterior">‹</button>
+      <button class="gnav r" id="gNext" aria-label="Foto siguiente">›</button>
+      <div class="dots" id="mDots"></div>
+    </div>
+    <div class="info">
+      <div class="cat label" id="mCat"></div>
+      <h3 id="mTitle"></h3>
+      <div class="price" id="mPrice"></div>
+      <p id="mDesc" style="margin:12px 0"></p>
+      <div class="label">Talla</div>
+      <div class="sizes" id="mSizes"></div>
+      <div class="hint" id="mHint" role="status"></div>
+      <button type="button" class="btn ghost" id="mAdd" style="color:var(--ink);width:100%;margin-bottom:8px">Agregar a la bolsa</button>
+      <a class="btn" id="mWa" href="#" target="_blank" rel="noopener" style="width:100%;text-align:center">Pedir por WhatsApp</a>
+      <p class="fine" style="margin-top:10px">Envío a toda Colombia. Pago por transferencia o contraentrega.</p>
+    </div>
+  </div>
+</div>
+
+<div class="bagov" id="bag" hidden>
+  <div class="bscrim" id="bagScrim"></div>
+  <aside class="bagp" role="dialog" aria-modal="true" aria-label="Tu bolsa">
+    <div class="bagh"><h3>Tu bolsa</h3><button id="bagClose" class="bx" aria-label="Cerrar bolsa">×</button></div>
+    <div class="bagl" id="bagList"></div>
+    <div class="bagf" id="bagFoot">
+      <div class="bagt"><span>Total</span><b id="bagTotal">$0</b></div>
+      <div class="bfield"><label for="bfName">Nombre</label><input id="bfName" autocomplete="name"></div>
+      <div class="bfield"><label for="bfCity">Ciudad</label><input id="bfCity" autocomplete="address-level2"></div>
+      <div class="bfield"><label for="bfAddr">Dirección</label><input id="bfAddr" autocomplete="street-address"></div>
+      <div class="bfield"><label for="bfPay">Forma de pago</label><select id="bfPay"><option value="">Elige una opción</option><option>Transferencia</option><option>Contraentrega</option></select></div>
+      <div class="hint" id="bagErr" role="status"></div>
+      <a class="btn" id="bagSend" href="#" target="_blank" rel="noopener" style="width:100%;text-align:center">Enviar pedido por WhatsApp</a>
+      <button class="bclear" id="bagClear" type="button">Vaciar bolsa</button>
+    </div>
+  </aside>
+</div>
+<div class="toast" id="toast" role="status" hidden></div>
+
+<script>
+/* ===== CONFIGURACIÓN: edita aquí ===== */
+const CONFIG = {
+  whatsapp: '573001488256',
+  promo: 'Liquidación de Navidad · Promo hasta agotar existencias · Pide por WhatsApp',
+  tape: ['Liquidación de Navidad','Envíos a toda Colombia','Nike','Jordan','Adidas','New Balance','Feliz Navidad','Pago contraentrega','Streetwear'],
+  currency: 'COP'
+};
+/* fotos: lista de fotos del producto (imágenes incrustadas o archivos publicados junto a la página). Si está vacía se muestra un marcador de ejemplo. */
+const RAW=[["NIKE AF1 Blanco","download.webp"],["NIKE Shock TL Negro","20936234_51386682_1000.webp"],["NIKE TN Negro","01-lateral_3952aad8-57c8-4cc3-81b0-516e2f1e946f.webp"],["OFF WHITE Blanco Negro","1017783_01.webp"],["NIKE Shox R4 Plateado Negro Azul","01-shox-plateado-negro-celeste-principal.webp"],["JORDAN RETRO 11 LOW Negro Azul","21987169_53823191_1000.webp"],["LOUIS VUITTON SKATE 2 NEGRO","frontal.webp"],["NEW BALANCE 9060 Blanco Gris","19957698_44761463_1000.webp"],["D&G LACE Blanco","dg-lateral-1.webp"],["ADIDAS ADIZERO EVO SL Blanco Negro","01_00_standard_5f155944-6c8f-4d5a-a3e0-736e7214818b.webp"],["NIKE Free Metcon 6 Negro Blanco","28682167_57971861_1000.webp"],["NIKE P6000 Plateado","01-principal_7586994d-5355-4f71-b502-3ceb694d897d.webp"],["NIKE Shock TL Blanco","21300012_51528387_1000.webp"],["NIKE Mind 001 Rojo","971020-1200-auto.webp"],["ADIDAS Super Star Clasico","02-lateral_59eb64f0-805f-45d4-b7cc-58ca22c43c72.webp"],["NIKE SB DUNK LOW Panda Negro Blanco","02-dunk-negro-blanco-lateral_eb5d57cd-e268-4cda-b8b3-4fa1bcf6be8c.webp"],["NIKE Mind 001 Blanco","1064983-1200-auto.webp"],["NEW BALANCE 530","01-principal_f6b2a616-d1d5-49fc-ae9a-935aeca88eb1.webp"],["JORDAN RETRO 1 LOW Negro Blanco Charol","19765142_44208141_1000.webp"],["ADIDAS Super Star Andre","02-lateral_9f4b3a8e-5a1b-41f1-8759-07aa35d8dcd7.webp"],["PUMA SUEDE XL Negro Blanco","01-principal_8a29e7ef-4849-4d92-9a8d-79b3e1c6541e.webp"],["NIKE TN Blanco Negro","01-lateral_4f588b11-a8eb-468f-aedb-59377cb59fd7.webp"],["JORDAN RETRO 3 Fragment","15816308_29860804_1000.webp"],["JORDAN RETRO 1 LOW Paris","15237428_37164382_1000.webp"],["NIKE TN Blanco","01-lateral_9383e423-7526-450f-b907-49c551db2bf1.webp"],["JORDAN RETRO 1 Negro Charol","02-lateral_044aa92a-f718-4081-8f0c-4fa075cb854e.webp"],["ADIDAS Samba Clásico","02-lateral_778b6dba-bfa4-47f3-ae79-1a79c246c048.webp"],["JORDAN RETRO 4 Blanco Dorado","23053658_53239102_1000.webp"],["ADIDAS Super Star Blanco Gris","02-lateral_b3db706b-cc94-427f-89ae-040b1afaee78.webp"],["NIKE TN AIR MAX PLUS Blanco Negro","02-lateral_e8aa9e89-c7c9-4748-a3ca-48dc9b8a01d0.webp"],["NIKE V2K GRIS PLATEADO","19896067_50868747_1000.webp"],["PUMA XL BMW BLANCO","01-principal_31684090-27e0-48a1-8519-ed9193a7e933.webp"],["JORDAN RETRO 1 LOW Negro Charol","16550578_32292352_1000.webp"],["JORDAN RETRO 1 LOW Negro Rojo Sharol","IMG_0680-1.webp"],["NIKE TN AIR MAX PLUS Blanco Rojo","01-lateral_afc84e85-ac28-4b4f-be7d-d7253b7a03c4.webp"],["CH Negro","par-frontal_2f857354-e90f-4e16-9f22-05cd3427eb7f.webp"],["NEW BALANCE 9060 Beige Gris","NEWBALANCE9060-GRIS_BEIGE1.webp"],["JORDAN RETRO 11 Negro Azul","13159000_21517714_1000_1ee02798-9284-4738-ae5d-289fe7aa525f.webp"],["JORDAN RETRO 3 Blanco Azul Rosa","fecha-de-lanzamiento-de-los-air-jordan3-white-and-cobalt-bliss-hq0784-101_1.webp"],["ADIDAS Super Star Negro Gris","01-vista.webp"],["JORDAN RETRO 1 Rojo Blanco","01-principal_6b0891bc-d1d4-4859-8d26-c60214bb7aa0.webp"],["ADIDAS Samba XLG Clásico","Foto-014.webp"],["MCQUEEN Blanco Negro","Alexander-McQueen-F.webp"],["ADIDAS ULTRABOUNCE Negro Gris","exec-a13ceca1-09f1-468c-8331-0ba184c30487.png"],["NIKE TN Blanco Negro Amarillo","01-lateral_af01c33a-9ff0-4314-88cf-f68ea8ba646e.webp"],["NEW BALANCE 574 Beige Azul","4ED6984A-2F65-4A80-87C0-3955B7F6BDB2.webp"],["NIKE SB DUNK LOW Azul Blanco","01-dunk-azul-principal.webp"],["PUMA 180 Blanco Azul","puma-1.webp"],["NEW BALANCE 9060 Blanco","22984693_53058840_1000.webp"],["NIKE P6000 Negro Gris","01-principal_2b59ba61-3921-4352-a114-fb64340adeef.webp"],["LOUIS VUITTON TRAINER Negro Blanco","louis-vuitton-tenis-lv-trainer--AQ9U2ADN02_PM2_Frontview.webp"],["REEBOK Club Blanco","REEBOKCLUBCBLANCA2.webp"],["ADIDAS EQ21 BOUNCE Negro Gris","lateral-derecho_f1180d9b-7bcd-4453-87e7-42edd7054196.webp"],["NIKE Free Metcon 6 Blanco Negro","28271891_57723397_1000.webp"],["NIKE Shox R4 Blanco Plateado","01-shox-blanco-plateado-principal.webp"],["CH 60 Negro","par-frontal-1.webp"],["NEW BALANCE 530 Negro Blanco","02-lateral_f8376217-8459-4b21-a785-531fc353f84e.webp"],["ADIDAS Campus Negro Goma","02-lateral_f39a8bc4-626e-4384-9705-255df9a329ea.webp"],["ADIDAS Super Star Negro Gris II","01-vista_527438ea-cfe7-49b6-9f82-aa5fa71370a9.webp"],["NIKE Shox R4 Rojo Plateado","01-shox-rojo-negro-principal.webp"],["NIKE SB DUNK LOW Cafe","01-dunk-cafe-principal.webp"],["ADIDAS Campus Negro","01-principal_3c0b7d1a-6e9c-4d23-b3f6-a32aa389162a.webp"],["NIKE AF1 Rojo","01-lateral_fb5060d6-8757-4701-99d8-a0b8dfe72df6.webp"],["JORDAN RETRO 1 Negro Rojo","02-lateral_96685186-e2bb-4bd9-ac10-678fe03c269c.webp"],["ON Cloudboom Volt Negro Blanco","857127b4e251d7ccbe489bbc515456b60939536e.webp"],["NIKE Shox Ride 2 Blanco Rojo Supreme","StockXAndre4_26_e41eeb5c-fe98-4cb8-bb5d-8b4b7eb8c033.webp"],["NIKE Shox R4 Plateado Negro Azul Oscuro","01-shox-plateado-negro-azul-principal.webp"],["NIKE AF1 07 Burdeos","02-lateral-opuesto_b4cb2a34-44ad-4edf-9841-e813fe03dec7.webp"],["ADIDAS Super Star Blanco Negro","02-lateral_c22ce8fb-e1f9-4f02-b069-43e642857f81.webp"],["ADIDAS Sambarose Clasico","02-lateral_b23d842b-f60f-46c9-b0df-f3bd7907691c.webp"],["JORDAN RETRO 11 Negro Rojo","13157781_14625019_1000.webp"],["NIKE Cortez Negro Blanco","62d0ce6ab4e6ddf2f9f4d425f59faa6f.webp"],["ON Running Cloudtilt Beige Vinotinto","28596072_57960419_1000.webp"],["ON Running Cloudtilt Blanco Negro","24184032_58380918_1000.webp"],["ON Cloudsurfer 2 Beige Gris","28709611_58675454_1000.webp"],["ON Cloud 6 Negro Naranja Violeta","185AB5B0-7AAB-4736-852E-AC6677F3E6A2.webp"],["JORDAN RETRO 1 LOW Blanco","19090668_41665552_1000.webp"],["NIKE P6000 Gris Negro","02-lateral_d14a047f-b73e-443d-89c3-72f04f6a21aa.webp"],["JORDAN RETRO 1 High x Off-White","32425627_66112781_1000.webp"],["NIKE Shox Ride 2 Negro Supreme","Nike-Shox-Ride-2-SP-Supreme-Black.webp"],["NIKE TN Blanco Gris Verde","02-lateral_f9f4cbfe-7e4d-4993-89f8-847980dd1489.webp"],["JORDAN RETRO 1 Rojo Blanco Negro","01-principal_2b3ccd4e-1e74-487c-87ed-97232738a306.webp"],["JORDAN RETRO 3 Blanco Azul","34034085_65450572_1000.webp"],["BAPE Shark Sta Low Azul Gris Blanco","0ZXSHW291909NBLZ-pdp-2_21f76bd9-2078-481c-ab60-18985c67ed5a.webp"],["VANS Hylane Negro Blanco","190860-1200-auto.webp"],["NIKE Shox R4 Blanco Rojo","01-shox-blanco-crema-rojo-principal.webp"],["JORDAN RETRO 3 Blanco Azul Verde Rosa","1004662-1200-auto.webp"],["JORDAN RETRO 4 Blanco Negro","18376756_39863773_1000.webp"],["ADIDAS Samba Negro Blanco","01-principal_d04dc9b9-6ece-4208-96fd-cc97dea6d24a.webp"],["JORDAN RETRO 4 Negro Rojo Gris","20853482_52802935_1000.webp"],["PUMA Club 2 Blanco Azul","puma-8.webp"],["JORDAN RETRO 11 LOW Azul Claro Blanco","1038317-1200-auto.webp"],["JORDAN RETRO 4 Negro Blanco","22638138_54500848_1000.webp"],["JORDAN RETRO 4 Negro Rojo","17371827_37699721_1000.webp"],["JORDAN RETRO 4 Negro Cafe","main-square_1200x_607e7ffe-edf1-4e2c-8b05-e0e401eb6839.webp"],["JORDAN RETRO 3 Blanco Azul Negro","15269532_26970306_1000.webp"],["PUMA Club 2 Blanco","puma-10.webp"],["JORDAN RETRO 4 Negro Amarillo","13812408_21668472_1000.webp"],["NIKE SB DUNK LOW Disrupt 2 Beige Blanco","Nike-Dunk-Low-Disrupt-2-DH4402-101-6_2048x2048_21c34625-f000-485f-abdb-3bd1e78ef9a3.webp"],["JORDAN RETRO 1 Blanco Rojo Negro","02-lateral_37589472-88dd-40c3-895b-36e6ac78631c.webp"],["PUMA Club 2 Blanco Verde","puma-4_6e2dbbfc-5b62-49a9-9956-d6bb779231a1.webp"],["ADIDAS Campus Beige","02-campus-beige-lateral.webp"],["NIKE AF1 Negro Violeta","02-lateral-opuesto_48d49ef4-7fa8-4f96-8144-52134e5cdce4.webp"],["BAPE Shark Sta Low Negro","bape-x-clot-shark-sta-black-ss25-product-shot-_1.webp"],["FILA ZAGATO Negro Beige","lateral-exterior_c8690f05-4a5f-4d22-9665-5d039af5943b.webp"],["PUMA Park Lifestyle Blanco Azul","Park-Lifestyle-Sneakers_3.webp"],["NIKE SB DUNK LOW Blanco Gris Supreme","2_1024x1024_2x_a19028a8-2267-4735-8be4-9360387b9c10.webp"],["JORDAN RETRO 4 Negro Gris","549151-1200-1200.webp"],["VANS Upland Blanco Negro","179497-1200-auto.webp"],["NIKE BLAZER Bota Blanco Negro","blazer-01.webp"],["LOUIS VUITTON SKATE Negro Brillo","louis-vuitton-lv-skate-sneaker--BS9U5PSR02_PM1_Sideview.webp"],["NIKE SB DUNK LOW Jarrito","19831145_50208930_1000.webp"],["JORDAN AIR Cadence Negro Rojo","01-principal_9bd8c773-b828-467a-b945-47626446dd30.webp"],["JORDAN AIR Cadence Blanco Rojo","01-principal_924918cc-1a7c-42ba-89e8-d4059d7c931d.webp"],["JORDAN RETRO 4 Blanco Amarillo Negro","AIR_JORDAN_4_RETRO.webp"],["NIKE TN Negro Azul","01-lateral_5431a75e-c00f-45a7-b07c-a3b20d1f3ef8.webp"],["NIKE TN Negro Amarillo","02-lateral-opuesto_2cb3b83f-67df-45d1-b1f2-32ea9893910e.webp"],["NIKE TN Gris Azul","01-lateral_0b4154d7-a886-4bbe-b2d4-c67676deb38b.webp"],["NIKE TN Gris Blanco Rojo","01-lateral_668c5174-37bf-49dc-98e9-3f22e274f8ba.webp"],["PUMA Indoor OG Blanco Azul","23970706_54104201_1000.webp"],["PUMA Indoor OG Blanco Verde","25768740_57706466_1000.webp"],["PUMA Indoor OG Blanco Gris","24314748_54347795_1000.webp"],["JORDAN RETRO 6 Negro Amarillo Rojo","14274346_20606670_1000.webp"],["JORDAN RETRO 6 Blanco Negro","AIR_JORDAN_6_RETRO_1.webp"],["JORDAN RETRO 6 Blanco Rojo","13157787_14625034_1000.webp"],["JORDAN RETRO 6 Negro Naranja","13157742_14717373_1000.webp"],["NIKE SB DUNK LOW PRO Gris Blanco","19733339_44087011_1000.webp"],["NIKE Shox R4 Dorado Negro","01-shox-dorado-negro-principal.webp"],["VANS Upland Negro Blanco","155491-1200-auto.webp"],["NIKE TN Negro Naranja","01-lateral_73b35a62-19c4-45ee-b286-1c1cda373342.webp"],["BAPE Sta Low Gris Blanco Negro","D_NQ_NP_2X_833947-CBT115864554905_082026-F.webp"],["BAPE Sta Low Negro Blanco Charol","36700422_68834937_1000.webp"],["BAPE Sta Low Blanco Negro Charol","E07D875F-7610-412B-BF90-CDA75B667179.webp"],["BAPE Sta Low Blanco Negro","19718135_50868167_1000.webp"],["BAPE Sta Low Shark Blanco","D_NQ_NP_2X_716992-CBT114509737492_082026-F.webp"],["BAPE Sta Low Shark Negro Blanco","32295054_62461883_1000.webp"],["LOUIS VUITTON SKATE NEGRO BLANCO","Louis-Vuitton-Skate-LV-Para-Mujer-9.webp"],["LOUIS VUITTON TRAINER Negro","louis-vuitton-tenis-lv-trainer--BO9U5PMI02_PM2_Frontview.webp"],["BAPE Sta Low Shark Negro II","IMG-1769.webp"],["VANS Skool Negro Blanco","156417-1200-auto.webp"],["TIMBERLAND LV Trigo","lateral-exterior_1d8a3439-1078-4cee-8ce9-aa25897d078a.webp"],["TIMBERLAND LV Negro","lateral-exterior_37a0ded0-101d-47ca-a16a-935ec96f1d75.webp"],["TIMBERLAND Clasica Trigo","lateral_8d0d9ce3-e2bb-4dfc-ad6c-e149e772c4c8.webp"],["DIESEL Tyche Verde Blanco Amarillo","lateral_f0c05214-02de-4e78-9acc-bcc5460edba1.webp"],["VALENTINO BLANCO","501EC2A3-6B83-4385-8665-5F74501653BD_b3bd88e1-33e5-40ab-9b0a-1eec3436935a.webp"],["FILA ZAGATO Blanco Azul Rojo","lateral-exterior_711ede49-22df-4468-8932-20da50ef668d.webp"],["ON Cloud 6 Negro Blanco","ONCLOUDRUNNER2-NEGRO_BLANCO1.webp"],["ADIDAS Super Star Negro Blanco","01-principal_105ce001-57c9-4f25-892a-2f24d0d69476.webp"],["ADIDAS ADIZERO EVO SL Negro Blanco","28012898_57662351_1000.webp"],["NIKE CORTEZ Verde","E4BBBC5C-D1AF-4E0D-B7A1-D76EAC4D6C0C_5a627e5f-dc7a-4dca-bff8-b38382e7d4d8.webp"],["NIKE CORTEZ Plateado","23082025-_DSC3862-Editar-600x600.webp"],["NIKE Cortez Blanco Rojo Azul","677115-1200-auto_aba5531a-457f-4e07-bdd8-4bfb41ef0a3b.webp"],["NIKE Nocta Hot Step 2 Negro","25379174_56228274_1000_d3e6a301-3cee-4d5e-9d42-2b3453ca83e4.webp"],["NIKE AF1 Bota Blanco","404937-1200-auto_ef23e301-7570-4bcf-a70c-20b2012a5043.webp"],["NIKE AF1 Bota Negro","16973723_34065335_1000_1.webp"],["NIKE AF1 Negro","16403441_32260539_1000.webp"],["PUMA Park Blanco Azul Oscuro","Tenis-Puma-Park-Lifestyle-Para-Hombre-1_f25b8333-f7bf-4a01-b542-065d2984a15d.webp"],["LE COQ SPORTIF Platinium 2 Negro","frontal_fd698b18-7ae4-4df6-b369-7c846348e54b.webp"],["LE COQ SPORTIF Negro Rojo Blanco","par-frontal_aa8c6c93-d7e4-417a-9f58-b617a864acb2.webp"],["LE COQ SPORTIF Negro Naranja Blanco","frontal_f10c774e-21ec-499b-a09a-0cbc324808ca.webp"],["ASICS Gel-1130 Blanco Verde","1349096_01_jpg_5807d997-e85f-49cc-a5e5-429f0e6c540b.webp"],["ASICS GEL KAYANO 14 Rosa Plateado","ASICS_GEL_1130_WHITE_SILVER_PINK_88b21fc3-3fec-43d9-a43a-715e3ddc4e98.webp"],["ASICS GEL KAYANO 14 Gris Plateado","24157854_69389776_1000_18bf3e3b-6f0d-405f-bd4c-e93466452de9.webp"],["VANS Hylane Azul Gris","Tenis-Vans-Hylane-Para-hombre-2_3e0e3f52-437c-4171-9e74-8b37b483286a.webp"],["BAPE Sta Low Rojo Amarillo","lateral-derecho_ed2e2a6d-67d3-48ef-86e8-d46ec49f5026.webp"],["BAPE Sta Low Azul Negro","lateral-derecho_4c10c05b-07b6-4998-b512-abfb6d535dda.webp"],["BAPE Sta Low Shark Negro Naranja","lateral-derecho_cd550f1f-592f-49e4-9286-a153b7d1f9a8.webp"],["BAPE Sta Low Shark Verde Amarillo","lateral_53de2a3f-b163-4c09-94cf-1743debb220f.webp"],["LOUIS VUITTON SKATE 2 Gris","frontal_943b7a29-8275-407c-88a6-7079e5abb0b1.webp"],["NIKE Air Max 95 Negro Gris Rojo","Foto-007.webp"],["NIKE SB DUNK LOW Negro Azul Charol","Foto-087.webp"],["JORDAN RETRO 3 Negro","Foto-040.webp"],["NEW BALANCE 9060 Gris","Foto-093.webp"]];
+const IMG='https://www.paisasneakers.com/cdn/shop/files/';
+const GAL=[["download.webp","02-lateral-opuesto.webp","03-trasera_8a0edf80-61bd-46ff-a2a1-446283fa73f2.webp","04-af1-blanco-detalle.webp","05-af1-blanco-puestos.webp","06-af1-blanco-par-vista-superior.webp"],["20936234_51386682_1000.webp","20936234_51386656_1000.webp","20936234_51386686_1000.webp","59C94357-6096-4018-A170-044CB41AA08F_2b2520a6-47a9-440f-ab83-eff2c6c5d44c.jpg","5DEF457E-D826-41F5-AF73-37C4269ED72A_96cb9dc0-6fb9-4968-b1a8-658246cabc79.jpg"],["01-lateral_3952aad8-57c8-4cc3-81b0-516e2f1e946f.webp","02-par_fe4978af-f9ab-4d25-b2f7-fe41d7115d28.webp","03-trasera_9113aff8-848e-4daa-8d89-eb4e7fea01f5.webp","7AD1AAE4-50E4-4CDA-91CA-623ABBE14E14.jpg","443D826A-6395-4D05-B5E7-A9BA7F981EF8.jpg"],["1017783_01.webp","1017783_08.webp","1017783_03.webp","1017783_02.webp","1017783_06.webp","1017783_04.webp","1017783_07.webp","94956EE9-0510-41CA-8AA4-8269AFEEEF36.jpg","B1660A56-BCE8-4B59-97AC-2F05BE8D519F.jpg","BFA350DC-9D03-41CC-80A1-62DD8B9F7351_3069b002-7878-4ca5-bf08-1b448b03b12c.jpg"],["01-shox-plateado-negro-celeste-principal.webp","02-shox-plateado-negro-celeste-vista-2.webp","03-shox-plateado-negro-celeste-vista-3.webp"],["21987169_53823191_1000.webp","21987169_53823204_1000.webp","21987169_53823208_1000.webp","E6CB86F6-2EEA-40EB-8022-29A4ABE97755.jpg","020C4425-6A4B-483D-BE81-28FC6FB58AE1.jpg"],["frontal.webp","lateral-exterior.webp","trasera.webp","lateral-interior.webp"],["19957698_44761463_1000.webp","19957698_44761462_1000.webp","19957698_44760838_1000.webp","19957698_44761460_1000.webp"],["dg-lateral-1.webp","dg-par.webp","dg-lateral-2.webp","dg-en-mano.webp","EE6DF901-D723-40FE-AFEB-6D78E236A6E9.jpg","WhatsApp_Image_2026-08-13_at_6.35.06_PM.jpg","WhatsApp_Image_2026-08-13_at_6.35.34_PM.jpg"],["01_00_standard_5f155944-6c8f-4d5a-a3e0-736e7214818b.webp","04_standard_d35db4ea-a1d3-4838-aee4-6ed0cd88cccf.webp","05_standard_9b560d0c-de40-46fc-9603-29211d9b595e.webp","06_standard_1e1e4ec0-6b45-4c22-8752-91a5516b69a1.webp","42_detail_05bfac06-6e84-4ee3-9f6e-84122212ea35.webp"],["28682167_57971861_1000.webp","28682167_57971877_1000.webp","28682167_57971867_1000.webp","28682167_57971884_1000.webp"],["01-principal_7586994d-5355-4f71-b502-3ceb694d897d.webp","02-lateral_6ba2d7a3-8d3c-4b28-aa57-d49cfaf15d2a.webp","03-lateral-opuesto_49edcc34-1690-4e37-b408-41320f59a58d.webp","C1B55328-8314-488D-BFDE-99BEA8D9DFAD.jpg","CD14D116-2192-45B9-9D94-CFE8652945DA.jpg"],["21300012_51528387_1000.webp","21300012_51528388_1000.webp","21300012_51528393_1000.webp","0D8F92A5-E428-4FD9-8416-A04F0FF06368_74189e17-de1e-45d9-ae9d-b1e87f192b9c.jpg","E9FE2783-376B-4F36-ABAF-66C9DEF31CDD_e68cf16f-b831-4ba3-b835-d89f4797d061.jpg"],["971020-1200-auto.webp","971021-1200-auto.webp","971022-1200-auto.webp","971023-1200-auto.webp","971024-1200-auto.webp","971025-1200-auto.webp","971026-1200-auto.webp"],["02-lateral_59eb64f0-805f-45d4-b7cc-58ca22c43c72.webp","01-principal_b490ec9c-ec84-404e-b88b-9b03b9a04f98.webp","03-lateral-opuesto.webp","FullSizeRender_c4415767-13f9-45c0-b410-cc7495fb1a68.jpg","FullSizeRender_065e6683-f91d-4665-b865-6ade56c5b51f.jpg"],["01-dunk-negro-blanco-principal_9a961731-fe1e-4ec9-be33-be7fcd416120.webp","02-dunk-negro-blanco-lateral_eb5d57cd-e268-4cda-b8b3-4fa1bcf6be8c.webp"],["1064983-1200-auto.webp","1064984-1200-auto.webp","1064985-1200-auto.webp","1064986-1200-auto.webp","1064987-1200-auto.webp","1064989-1200-auto.webp"],["01-principal_f6b2a616-d1d5-49fc-ae9a-935aeca88eb1.webp","02-lateral_5f3db21f-780e-4e40-b992-39cdae5d0398.webp","04-trasera_27b913a6-e7f4-4146-891c-98ecb85947c3.webp","03-suela.webp","74AA1276-05FB-4758-87B3-44282D05365D.jpg","4F4278A0-E9B1-4D24-91B9-CD82FA88A652.jpg","FB715C45-23BA-4F8E-912C-C6A52BE7558B_957794c6-4028-468a-95f9-f4472c4dffee.jpg"],["19765142_44208141_1000.webp","19765142_44206460_1000.webp","19765142_44207312_1000.webp","19765142_44207315_1000.webp","19765142_44208140_1000.webp","A57BDC6C-C639-4E70-9AB9-BCD619EC6C8B.jpg","3EF018C3-EA51-4AD6-96B8-C74D68F8B47D.jpg"],["02-lateral_9f4b3a8e-5a1b-41f1-8759-07aa35d8dcd7.webp","01-principal_f3798f0e-ca24-4171-97d7-8aae624a817f.webp","03-lateral-opuesto_54526033-9ba1-4fcc-a6fb-5acc41fd5cae.webp","04-detalle-ambientado_7f664168-759d-4697-a43d-29b96b79da8a.webp"],["01-principal_8a29e7ef-4849-4d92-9a8d-79b3e1c6541e.webp","02-lateral_4bffb7f2-9312-45ff-834f-bf4a89fd67bb.webp","03-detalle-trasero_c2227232-8e83-46bb-a701-08e3ffb20ed2.webp","04-puma-suede-xl-negro-ambientada.webp","05-puma-suede-xl-negro-ambientada.webp"],["01-lateral_4f588b11-a8eb-468f-aedb-59377cb59fd7.webp","02-par_0f3fee0d-71aa-4f18-8db6-0c7bb9f42c7c.webp","03-trasera_ef867194-2a8a-428e-8d48-05013b29a7b2.webp","6F9EFF65-12E6-472C-B2FB-498D1A86527E.jpg","CC033E64-1069-4C76-B630-E74D6BE5930D.jpg"],["15816308_29860804_1000.webp","15816308_29860806_1000.webp","15816308_29860805_1000.webp","07D41D3F-6511-4738-90BF-3A67E522D849.jpg"],["15237428_37164382_1000.webp","15237428_37165116_1000.webp","15237428_37162903_1000.webp","F5C6D824-AFC3-470B-8212-E84C3A917240.jpg"],["01-lateral_9383e423-7526-450f-b907-49c551db2bf1.webp","02-par.webp","03-trasera_761e343f-dd60-4bf5-a5af-f08378108a90.webp"],["01-principal_769080c4-9e37-4ff8-bbfa-43eb17bb05a6.webp","02-lateral_044aa92a-f718-4081-8f0c-4fa075cb854e.webp","03-trasera_74e9cb0d-70e0-4b77-a267-cc600b0df7cd.webp","04-suela_ddbcf595-5e06-4122-9802-ba2c842af1ce.webp","C5BF1A8B-6160-4EE4-A1DA-0025DADC405D.jpg","95C27A5B-C8BD-4752-8FF4-93C9AF70133D.jpg"],["01-principal_56fb4322-d96a-4150-a086-0fc45cb41264.webp","02-lateral_778b6dba-bfa4-47f3-ae79-1a79c246c048.webp","03-par_5be82d45-c8dc-4b9b-949f-1f1f43306d08.webp","04-detalle_a7429560-92bf-4743-8230-e3362bcc331d.webp"],["23053658_53239102_1000.webp","23053658_53239101_1000.webp","23053658_53239110_1000.webp","23053658_53239119_1000.webp"],["01-principal_6015ffcd-1c6d-4343-aae2-f885415a5783.webp","02-lateral_b3db706b-cc94-427f-89ae-040b1afaee78.webp","03-trasera.webp"],["02-lateral_e8aa9e89-c7c9-4748-a3ca-48dc9b8a01d0.webp","01-frontal.webp","03-lateral-opuesto_adf0fc0a-0e38-46de-8c8c-d5a0a13382f0.webp"],["19896067_50868747_1000.webp","19896067_50868744_1000.webp","19896067_50868749_1000.webp","19896067_50868737_1000.webp","F26BA612-8C7B-419E-8ECE-29AEA02B3037.jpg","6763A8AC-C9FB-4E4F-8CF8-5C5EC022534C.jpg"],["01-principal_31684090-27e0-48a1-8519-ed9193a7e933.webp","02-individual_68573dd5-8975-406d-b36b-b42655b5d798.webp"],["16550578_32292352_1000.webp","16550578_32291206_1000.webp","16550578_32291207_1000.webp"],["IMG_0680-1.webp","IMG_0682.webp","IMG_0681.webp"],["01-lateral_afc84e85-ac28-4b4f-be7d-d7253b7a03c4.webp","02-par_cd46e516-ec98-4f8e-896b-bc7cf2821b1a.webp","03-par-suela.webp"],["par-frontal_2f857354-e90f-4e16-9f22-05cd3427eb7f.webp"],["NEWBALANCE9060-GRIS_BEIGE1.webp","NEWBALANCE9060-GRIS_BEIGE2.webp","NEWBALANCE9060-GRIS_BEIGE3.webp"],["13159000_21517714_1000_1ee02798-9284-4738-ae5d-289fe7aa525f.webp","13159000_21517716_1000_f2145e21-a8e7-4a13-b7c4-c96185c731b8.webp","13159000_21517719_1000_e3c23323-2c36-4b1f-a1d6-43eecfe0ef88.webp","FE9A26BB-7F41-456D-8A34-A8FFF55EC960.jpg","48B9FE3A-1623-49CD-ABD9-523C5C318648_ea8f3faa-040d-4b64-bc8e-a7a96f625322.jpg"],["fecha-de-lanzamiento-de-los-air-jordan3-white-and-cobalt-bliss-hq0784-101_1.webp","fecha-de-lanzamiento-de-los-air-jordan3-white-and-cobalt-bliss-hq0784-101_3.webp","fecha-de-lanzamiento-de-los-air-jordan3-white-and-cobalt-bliss-hq0784-101.webp","fecha-de-lanzamiento-de-los-air-jordan3-white-and-cobalt-bliss-hq0784-101_2.webp","C8A7E2E6-E403-4742-A0DD-5BCC1CABCABB.jpg","6AA22701-E4BE-4999-8E43-3320F2178DE6.jpg"],["01-vista.webp","02-vista.webp"],["01-principal_6b0891bc-d1d4-4859-8d26-c60214bb7aa0.webp","02-frontal.webp","03-lateral_71761eff-4524-4823-9b12-89d6a25c41f2.webp","04-trasera_cb9ce574-1f75-4950-89a6-e8dbd94020b6.webp","27C4DED7-9AAD-4301-9FF2-942F0651117F.jpg"],["Foto-014.webp","Foto-017.webp","Foto-018.webp","Foto-015.webp","Foto-016.webp","Foto-019.webp","Foto-020.webp"],["Alexander-McQueen-F.webp","Alexander-McQueen-L.webp","Alexander-McQueen-E.webp","Alexander-McQueen-R.webp","50C426EF-5F66-413F-908F-F941E89A3723.jpg"],["exec-a13ceca1-09f1-468c-8331-0ba184c30487.png","46B55123-B914-4410-8236-5D63BC625A10.jpg"],["01-lateral_af01c33a-9ff0-4314-88cf-f68ea8ba646e.webp","02-lateral-opuesto_9d181229-c577-4353-8fb3-115ad2d57885.webp","03-trasera_6144f9da-af83-4608-97d2-ceba38a71c98.webp"],["4ED6984A-2F65-4A80-87C0-3955B7F6BDB2.webp","NEWBALANCE574-GRIS_AZUL2.webp","NEWBALANCE574-GRIS_AZUL3.webp","NEWBALANCE574-GRIS_AZUL4.webp"],["01-dunk-azul-principal.webp","02-dunk-azul-lateral.webp","03-dunk-azul-trasera.webp"],["puma-1.webp","puma-2.webp","puma-3.webp","puma-4.webp"],["22984693_53058840_1000.webp","22984693_53058826_1000.webp","22984693_53058841_1000.webp"],["01-principal_2b59ba61-3921-4352-a114-fb64340adeef.webp","02-lateral_89ad5ac6-803b-498e-9592-d3f517c7be11.webp"],["louis-vuitton-tenis-lv-trainer--AQ9U2ADN02_PM2_Frontview.webp","louis-vuitton-tenis-lv-trainer--AQ9U2ADN02_PM1_Sideview.webp","louis-vuitton-tenis-lv-trainer--AQ9U2ADN02_PM1_Closeupview.webp","louis-vuitton-tenis-lv-trainer--AQ9U2ADN02_PM1_Backview.webp","IMG-2730_f9d58538-875b-4fb9-bd1f-09acf551ea4d.jpg"],["REEBOKCLUBCBLANCA2.webp","REEBOKCLUBCBLANCA5.webp","REEBOKCLUBCBLANCA3.webp","REEBOKCLUBCBLANCA6.webp"],["lateral-derecho_f1180d9b-7bcd-4453-87e7-42edd7054196.webp","frontal_ecc4902c-ff74-4344-98d7-b5ad3428e2de.webp","lateral-izquierdo_3e3081a2-ec5d-498b-9caa-aa3e048b411b.webp","par.webp"],["28271891_57723397_1000.webp","28271891_57723383_1000.webp","28271891_57723380_1000.webp","28271891_57723369_1000.webp"],["01-shox-blanco-plateado-principal.webp","02-shox-blanco-plateado-vista-2.webp","03-shox-blanco-plateado-vista-3.webp"],["par-frontal-1.webp","par-frontal-2.webp"],["01-principal_de12b65f-2741-41f2-bbdb-f7c95bd82cd8.webp","02-lateral_f8376217-8459-4b21-a785-531fc353f84e.webp","03-par_842d4c9c-74b1-4c9b-ad5f-9ce98489393e.webp"],["01-principal_dba812a4-deee-4e10-9c89-d56576c4ff38.webp","02-lateral_f39a8bc4-626e-4384-9705-255df9a329ea.webp","03-trasera_c39b7040-bc60-41f6-bf9d-f6aa773c3e95.webp","05-par.webp"],["01-vista_527438ea-cfe7-49b6-9f82-aa5fa71370a9.webp","02-vista_2cfb5d81-9bb7-4400-afd6-04803c0916e3.webp"],["01-shox-rojo-negro-principal.webp","02-shox-rojo-negro-vista-2.webp"],["01-dunk-cafe-principal.webp","02-dunk-cafe-lateral.webp","03-dunk-cafe-trasera.webp"],["01-principal_3c0b7d1a-6e9c-4d23-b3f6-a32aa389162a.webp","02-individual_811d32a0-8665-4de5-b5d3-3b01fa57afc7.webp"],["01-lateral_fb5060d6-8757-4701-99d8-a0b8dfe72df6.webp","02-trasera.webp","03-frontal.webp","04-suela_657f76b9-99a6-4cd2-b0fe-97e3a086cbf8.webp"],["01-principal_1c8171fe-2aa7-48bb-9c11-36d5ad5fa104.webp","02-lateral_96685186-e2bb-4bd9-ac10-678fe03c269c.webp","03-suela_311576e5-24ba-40c0-9cad-59f4ae63d8c4.webp"],["857127b4e251d7ccbe489bbc515456b60939536e.webp","ebb902d486cebb4ba5cbb7b58e5a37a6ced3c71a.webp","4b5aab86ed680f257741b50176112cea31fde83f.webp","05132b5ea0ee1c06fbfeb7c3f36fd228464f3d10.webp"],["StockXAndre4_26_e41eeb5c-fe98-4cb8-bb5d-8b4b7eb8c033.webp","PROGRAMADAWWWCAMILA-2025-05-21T130345.027.webp","990909_01_jpg.webp"],["01-shox-plateado-negro-azul-principal.webp","02-shox-plateado-negro-azul-vista-2.webp","03-shox-plateado-negro-azul-vista-3.webp"],["02-lateral-opuesto_b4cb2a34-44ad-4edf-9841-e813fe03dec7.webp","01-lateral_349d7a54-f21a-47f7-b26b-4671c49d6956.webp","03-par_60b849c1-944d-4d85-a2b5-7d2abf12a130.webp"],["01-principal_5a822f0b-04b8-478b-bded-e81861b82cf5.webp","02-lateral_c22ce8fb-e1f9-4f02-b069-43e642857f81.webp","03-par_b27c5653-37db-417b-af02-eee8fadf82dd.webp","04-detalle_25fa8181-a0e0-47d9-af92-b1c99b734d90.webp"],["01-principal_f3ab413a-bc97-4c3a-8dba-c2abcf1a5afa.webp","02-lateral_b23d842b-f60f-46c9-b0df-f3bd7907691c.webp"],["13157781_14625019_1000.webp","13157781_14625020_1000.webp","13157781_14625021_1000.webp","13157781_14625022_1000.webp"],["62d0ce6ab4e6ddf2f9f4d425f59faa6f.webp","1079b933f5de506666e916222cd7cbb7.webp","129c80c8ae60d5754fad68530ab143dc.webp","202b707e5de9f19c710fe09c8b1b52c4.webp"],["28596072_57960419_1000.webp","28596072_57960407_1000.webp","28596072_57960428_1000.webp","WhatsAppImage2026-09-06at5.30.07PM_4.jpg"],["24184032_58380918_1000.webp","24184032_58380925_1000.webp","WhatsAppImage2026-09-06at5.30.07PM_2.jpg"],["28709611_58675454_1000.webp","28709611_58675458_1000.webp","28709611_58675471_1000.webp","WhatsAppImage2026-09-06at5.30.06PM_2.jpg"],["185AB5B0-7AAB-4736-852E-AC6677F3E6A2.webp"],["19090668_41665552_1000.webp","19090668_41665553_1000.webp","19090668_41665554_1000.webp"],["01-principal_40f6a565-a5bb-45fc-bf83-be89c3cc9724.webp","02-lateral_d14a047f-b73e-443d-89c3-72f04f6a21aa.webp","03-trasera_a5f678f4-cc50-4d1c-8834-e71022395a5c.webp"],["32425627_66112781_1000.webp","ImageGQ3.webp","ImageGQ.webp","ImageGQ2.webp","32425627_66114812_1000.webp"],["Nike-Shox-Ride-2-SP-Supreme-Black.webp","Nike-Shox-Ride-2-SP-Supreme-Black2.webp","Nike-Shox-Ride-2-SP-Supreme-Black3.webp"],["02-lateral_f9f4cbfe-7e4d-4993-89f8-847980dd1489.webp","01-par.webp","03-lateral-opuesto_2a2559e3-3a7c-4f37-ba90-dae5c428c419.webp"],["01-principal_2b3ccd4e-1e74-487c-87ed-97232738a306.webp","02-detalle-suela.webp","03-detalle-costuras.webp","WhatsAppImage2026-09-06at3.31.21PM_1.jpg"],["34034085_65450572_1000.webp","air-jordan-3-retro-levis-all-star-ir0912-400-resellzone-1.webp","air-jordan-3-retro-levis-all-star-ir0912-400-resellzone-2.webp"],["0ZXSHW291909NBLZ-pdp-2_21f76bd9-2078-481c-ab60-18985c67ed5a.webp","0ZXSHW291909NBLZ-pdp-1_f1701fb7-1550-4351-bbc6-11d117441f23.webp","0ZXSHW291909NBLZ-pdp-4_dc053b41-180f-46b0-bb28-afd0c6d00013.webp"],["190860-1200-auto.webp","190861-1200-auto.webp","190863-1200-auto.webp"],["01-shox-blanco-crema-rojo-principal.webp","02-shox-blanco-crema-rojo-vista-2.webp","03-shox-blanco-crema-rojo-vista-3.webp"],["1004662-1200-auto.webp","1004664-1200-auto.webp","1004665-1200-auto.webp","1004660-1200-auto.webp","1004666-1200-auto.webp"],["18376756_39863773_1000.webp","18376756_39865229_1000.webp","18376756_39863771_1000.webp"],["01-principal_d04dc9b9-6ece-4208-96fd-cc97dea6d24a.webp","02-lateral_1808fa35-bf2e-49d1-9101-5bdc1529d166.webp","03-par_40a2c41d-a793-453d-a9e8-0688ffd36aa9.webp","04-detalle.webp"],["20853482_52802935_1000.webp","20853482_52802932_1000.webp","20853482_52802936_1000.webp"],["puma-8.webp","puma-9.webp"],["1038317-1200-auto.webp","1038319-1200-auto.webp","1038315-1200-auto.webp","1038318-1200-auto.webp","1038321-1200-auto.webp"],["22638138_54500848_1000.webp","22638138_54500840_1000.webp","22638138_54500842_1000.webp","22638138_54500841_1000.webp"],["17371827_37699721_1000.webp","17371827_37698920_1000.webp","17371827_37698921_1000.webp"],["main-square_1200x_607e7ffe-edf1-4e2c-8b05-e0e401eb6839.webp"],["15269532_26970306_1000.webp","15269532_26970308_1000.webp","15269532_26970309_1000.webp"],["puma-10.webp","puma-11.webp"],["13812408_21668472_1000.webp","13812408_21668479_1000.webp","13812408_21668488_1000.webp"],["Nike-Dunk-Low-Disrupt-2-DH4402-101-6_2048x2048_21c34625-f000-485f-abdb-3bd1e78ef9a3.webp","Nike-Dunk-Low-Disrupt-2-DH4402-101-4_2048x2048_cdf9c3f9-04b6-45b3-b0ce-48e5a44392e0.webp","Nike-Dunk-Low-Disrupt-2-DH4402-101-7_2048x2048_83e0b82c-15b1-4f50-a025-f08a372d2b6d.webp","Nike-Dunk-Low-Disrupt-2-DH4402-101-8_2048x2048_f19b4c4d-67ea-44f9-9b69-0e784076b91e.webp"],["01-principal_0f42030d-a98f-419f-823e-998dbeaae52b.webp","02-lateral_37589472-88dd-40c3-895b-36e6ac78631c.webp","03-trasera_ece0dd20-6809-44d7-99c5-399abc27f02d.webp"],["puma-4_6e2dbbfc-5b62-49a9-9956-d6bb779231a1.webp","puma-5.webp","puma-6.webp","puma-7.webp"],["02-campus-beige-lateral.webp","01-campus-beige-principal.webp","03-campus-beige-trasera.webp","04-campus-beige-suela.webp"],["02-lateral-opuesto_48d49ef4-7fa8-4f96-8144-52134e5cdce4.webp","01-lateral_33722bcd-04c9-4883-81f3-69c724bd8e98.webp"],["bape-x-clot-shark-sta-black-ss25-product-shot-_1.webp","bape-x-clot-shark-sta-black-ss25-product-shot-_3.webp","bape-x-clot-shark-sta-black-ss25-product-shot-_4.webp"],["lateral-exterior_c8690f05-4a5f-4d22-9665-5d039af5943b.webp","frontal_400adcad-d05d-4cf5-8ed2-463197ea9124.webp","lateral-interior_97973d5b-a4e0-4ffa-b138-34e93cfc1420.webp"],["Park-Lifestyle-Sneakers_3.webp","Park-Lifestyle-Sneakers_1.webp","Park-Lifestyle-Sneakers_2.webp","Park-Lifestyle-Sneakers_4.webp","Park-Lifestyle-Sneakers.webp"],["2_1024x1024_2x_a19028a8-2267-4735-8be4-9360387b9c10.webp","4_1024x1024_2x_f40635e3-96c4-4a24-9765-3ca12d139d42.webp","6_1024x1024_2x_a19f8e05-90ea-485c-878d-f12e57960e13.webp","3_1024x1024_2x_58b210d5-9ec0-4f55-b987-71ebaaae53b3.webp"],["549151-1200-1200.webp","549155-1200-1200.webp","549153-1200-1200.webp","549156-1200-1200.webp","549157-1200-1200.webp"],["179497-1200-auto.webp","179629-1200-auto.webp","179893-1200-auto.webp"],["blazer-01.webp","blazer-04.webp","blazer-02.webp","blazer-05.webp","blazer-03.webp","WhatsAppImage2026-09-06at3.30.05PM_1.jpg"],["louis-vuitton-lv-skate-sneaker--BS9U5PSR02_PM1_Sideview.webp","louis-vuitton-lv-skate-sneaker--BS9U5PSR02_PM2_Frontview.webp","louis-vuitton-lv-skate-sneaker--BS9U5PSR02_PM1_Backview.webp"],["19831145_50208930_1000.webp","19831145_50208934_1000.webp","19831145_50208931_1000.webp","19831145_50208932_1000.webp"],["01-principal_9bd8c773-b828-467a-b945-47626446dd30.webp","02-lateral_1f8ae07b-7aab-4810-98a5-35ff5c163525.webp","03-trasera_e9e53235-b6e8-4da8-8e8f-2129d1bc711d.webp"],["01-principal_924918cc-1a7c-42ba-89e8-d4059d7c931d.webp","02-lateral_0f15f41a-1def-4c18-af74-88350df73690.webp","03-lateral-opuesto_e40e61a9-6bbe-470f-8b4b-7503087041ef.webp"],["AIR_JORDAN_4_RETRO.webp","AIR_JORDAN_4_RETRO_2.webp","AIR_JORDAN_4_RETRO_1.webp"],["01-lateral_5431a75e-c00f-45a7-b07c-a3b20d1f3ef8.webp","02-lateral-opuesto_cacb123b-77d2-485d-b4a0-f1241f2c3060.webp","03-par_bad9250a-6f16-4d20-a84d-00be2a955578.webp","04-trasera_3db84b1f-af2d-47d9-bd2b-410165e62f58.webp","05-detalle_7a4541c1-e3e9-4159-b6b5-2f2d071dfc93.webp"],["02-lateral-opuesto_2cb3b83f-67df-45d1-b1f2-32ea9893910e.webp","01-lateral_3e411851-891c-4bfa-8942-7deef6e366db.webp","03-par_9eaad4d6-883b-4b0f-a2f0-318883789152.webp","04-trasera_0d4d2d40-beca-4654-8df6-b7b62c63598f.webp"],["01-lateral_0b4154d7-a886-4bbe-b2d4-c67676deb38b.webp","02-lateral-opuesto_a9ef0513-f4b6-45fe-84f4-ba9c9d473995.webp","03-par_b799dd5a-1d7c-486e-a60b-25b1337c38cc.webp","04-trasera_8fdf336d-0ba3-4c32-b22b-f146ba2c2f43.webp"],["01-lateral_668c5174-37bf-49dc-98e9-3f22e274f8ba.webp","02-lateral-opuesto_5fdb71f8-42d9-4aee-8790-5a5e5dae43e1.webp","03-suela_c0af8279-14a3-4d23-8f87-dfc3f4b16167.webp"],["23970706_54104201_1000.webp","23970706_54104204_1000.webp","23970706_54104203_1000.webp"],["25768740_57706466_1000.webp","25768740_57706461_1000.webp","25768740_57706457_1000.webp","25768740_57706467_1000.webp"],["24314748_54347795_1000.webp","24314748_54347784_1000.webp","24314748_54347783_1000.webp","WhatsAppImage2026-09-06at3.28.18PM.jpg"],["14274346_20606670_1000.webp","14274346_20606676_1000.webp"],["AIR_JORDAN_6_RETRO_1.webp","AIR_JORDAN_6_RETRO_2.webp","AIR_JORDAN_6_RETRO_3.webp","AIR_JORDAN_6_RETRO.webp","AIR_JORDAN_6_RETRO_4.webp"],["13157787_14625034_1000.webp","13157787_14625035_1000.webp","13157787_14625037_1000.webp","13157787_14625036_1000.webp"],["13157742_14717373_1000.webp","13157742_14717375_1000.webp","13157742_14717378_1000.webp","13157742_14717376_1000.webp"],["19733339_44087011_1000.webp","19733339_44083871_1000.webp","19733339_44083886_1000.webp"],["01-shox-dorado-negro-principal.webp","02-shox-dorado-negro-vista-2.webp"],["155491-1200-auto.webp","155904-1200-auto.webp","168231-1200-auto.webp","162903-1200-auto.webp"],["01-lateral_73b35a62-19c4-45ee-b286-1c1cda373342.webp","02-lateral-opuesto_919c52d2-bd09-4135-b464-88b8897018c9.webp","03-par_eb383495-31e9-4217-812e-5c6cd36e22c6.webp","04-trasera_e0724505-7a55-45de-947c-e5a81cfb063b.webp","05-detalle_98bdd44d-5320-4e75-9edf-9554296551e5.webp"],["D_NQ_NP_2X_833947-CBT115864554905_082026-F.webp","D_NQ_NP_2X_855738-CBT115864554945_082026-F.webp","D_NQ_NP_2X_921261-CBT114509623550_082026-F.webp","D_NQ_NP_2X_796383-CBT114509735074_082026-F.webp"],["36700422_68834937_1000.webp","36700422_68834897_1000.webp","36700422_68834953_1000.webp","36700422_68834969_1000.webp"],["E07D875F-7610-412B-BF90-CDA75B667179.webp","EC6767AD-2C10-4C0C-A670-FFC44AE9BEE5.webp","EAF62B36-AC52-43E0-93FF-BF09CAE5757C.webp","9BB28D53-92BE-40FB-91AB-8A1A283ACDC8.webp"],["19718135_50868167_1000.webp","19718135_50868173_1000.webp","19718135_50868168_1000.webp","19718135_50868172_1000.webp"],["D_NQ_NP_2X_716992-CBT114509737492_082026-F.webp","D_NQ_NP_2X_933885-CBT114510146566_082026-F.webp","D_NQ_NP_2X_617227-CBT114510146406_082026-F.webp","D_NQ_NP_2X_976270-CBT115864351405_082026-F.webp"],["32295054_62461883_1000.webp","32295054_62461990_1000.webp","32295054_62461946_1000.webp","32295054_62462033_1000.webp"],["Louis-Vuitton-Skate-LV-Para-Mujer-9.webp","Louis-Vuitton-Skate-LV-Para-Mujer-10.webp","1A0AA2A8-340C-48B6-BABC-0DBD4488FDCD_b7302e2c-e61c-4056-b64e-9660c26f3651.jpg"],["louis-vuitton-tenis-lv-trainer--BO9U5PMI02_PM2_Frontview.webp","louis-vuitton-tenis-lv-trainer--BO9U5PMI02_PM1_Sideview.webp","louis-vuitton-tenis-lv-trainer--BO9U5PMI02_PM1_Backview.webp","78A6C1B1-9AA1-4458-AD19-C9388816688E.jpg"],["IMG-1769.webp","frontal_749c9160-ded7-404d-a085-d8a2e1ef3cda.webp","IMG-1770.webp","lateral_3f0769e0-6704-4669-aec6-4c236d3e7d2a.webp"],["156417-1200-auto.webp","159231-1200-auto.webp","167397-1600-auto.webp","161889-1200-auto.webp"],["lateral-exterior_1d8a3439-1078-4cee-8ce9-aa25897d078a.webp","frontal_e3cfeda3-03d9-4221-a801-3970cc607fe5.webp","lateral-interior_792a95d5-e114-493e-8a06-5bc37600f576.webp","587467083_18053088524655175_2716824404157554609_n.jpg"],["lateral-exterior_37a0ded0-101d-47ca-a16a-935ec96f1d75.webp","frontal_7b307f31-9a2a-43d6-b150-dcc9c1046e4f.webp","lateral-interior_288eab1e-6f91-478f-a420-f35a2c222e38.webp","WhatsAppImage2026-09-06at3.30.34PM_eb4c4919-4bc2-4adf-9c56-76bef4e352f3.jpg"],["lateral_8d0d9ce3-e2bb-4dfc-ad6c-e149e772c4c8.webp","frontal_8dc52930-4bc9-4b40-9e6c-6f8826d972c2.webp","par-trasero_c45279f2-3c76-4a5e-bca8-7c3f6c08758e.webp"],["lateral_f0c05214-02de-4e78-9acc-bcc5460edba1.webp","frontal_ca7e4c1b-731b-4387-bed1-5f5627cf5bac.webp","par-frontal_4f7cdace-6fa7-4791-873b-120fe23245ca.webp","par-trasero.webp"],["501EC2A3-6B83-4385-8665-5F74501653BD_b3bd88e1-33e5-40ab-9b0a-1eec3436935a.webp"],["lateral-exterior_711ede49-22df-4468-8932-20da50ef668d.webp","lateral-interior_dc823842-e89d-4e9c-9cde-0b96d5225421.webp","WhatsAppImage2024-09-30at4.28.11PM_1_f1cc9a13-2edc-4d47-b217-d0e919d20ba3.webp"],["ONCLOUDRUNNER2-NEGRO_BLANCO1.webp","ONCLOUDRUNNER2-NEGRO_BLANCO2.webp","ONCLOUDRUNNER2-NEGRO_BLANCO3.webp","177f5da4-3254-4dd1-8b83-90eb381fb61e.webp"],["01-principal_105ce001-57c9-4f25-892a-2f24d0d69476.webp","02-detalle.webp","A423D945-D34A-424D-AFA3-61C9DC0ED8B4.webp"],["28012898_57662351_1000.webp","28012898_57662388_1000.webp","28012898_57662235_1000.webp","28012898_57662429_1000.webp"],["E4BBBC5C-D1AF-4E0D-B7A1-D76EAC4D6C0C_5a627e5f-dc7a-4dca-bff8-b38382e7d4d8.webp","E4BBBC5C-D1AF-4E0D-B7A1-D76EAC4D6C0C_2c4fff12-4ff7-4107-b048-bc5309f9a93b.webp","E4BBBC5C-D1AF-4E0D-B7A1-D76EAC4D6C0C_8d13aa83-499c-4de8-9088-4b7fde0e144a.webp"],["23082025-_DSC3862-Editar-600x600.webp","23082025-_DSC3857-Editar-scaled_8a72813e-1747-48d8-b29a-d7b0c482f7b4.webp","23082025-_DSC3860-Editar-scaled.webp"],["677115-1200-auto_aba5531a-457f-4e07-bdd8-4bfb41ef0a3b.webp","689255-1200-auto.webp","690778-1200-auto.webp","694234-1200-auto.webp"],["25379174_56228274_1000_d3e6a301-3cee-4d5e-9d42-2b3453ca83e4.webp","25379174_56228272_1000.webp","25379174_56228270_1000.webp","25379174_56228271_1000.webp"],["404937-1200-auto_ef23e301-7570-4bcf-a70c-20b2012a5043.webp","442315-1200-auto.webp","479003-1200-auto.webp"],["16973723_34065335_1000_1.webp","16973723_34064400_1000.webp","16973723_34065336_1000.webp"],["16403441_32260539_1000.webp","16403441_32260540_1000.webp","16403441_32260541_1000.webp"],["Tenis-Puma-Park-Lifestyle-Para-Hombre-1_f25b8333-f7bf-4a01-b542-065d2984a15d.webp","Tenis-Puma-Park-Lifestyle-Para-Hombre-4_d3607b89-5cf8-4f4d-baf6-4d51fee66cd5.webp","Tenis-Puma-Park-Lifestyle-Para-Hombre-2_762e0e5e-bcfa-4200-926b-9f735c372d86.webp"],["frontal_fd698b18-7ae4-4df6-b369-7c846348e54b.webp"],["par-frontal_aa8c6c93-d7e4-417a-9f58-b617a864acb2.webp"],["frontal_f10c774e-21ec-499b-a09a-0cbc324808ca.webp"],["1349096_01_jpg_5807d997-e85f-49cc-a5e5-429f0e6c540b.webp","1349096_08_jpg.webp","1349096_06_jpg.webp","1349096_03_jpg.webp"],["ASICS_GEL_1130_WHITE_SILVER_PINK_88b21fc3-3fec-43d9-a43a-715e3ddc4e98.webp","21240496_51073470_1000.webp","21240496_51073467_1000.webp","21240496_51073464_1000.webp"],["24157854_69389776_1000_18bf3e3b-6f0d-405f-bd4c-e93466452de9.webp","24157854_69389777_1000.webp","24157854_69389778_1000.webp","24157854_69389779_1000.webp"],["Tenis-Vans-Hylane-Para-hombre-2_3e0e3f52-437c-4171-9e74-8b37b483286a.webp","Tenis-Vans-Hylane-Para-hombre-1.webp","Tenis-Vans-Hylane-Para-hombre-3.webp"],["lateral-derecho_ed2e2a6d-67d3-48ef-86e8-d46ec49f5026.webp","par-iron-man.webp","par-frente-espalda.webp"],["lateral-derecho_4c10c05b-07b6-4998-b512-abfb6d535dda.webp","frontal_b14c4830-7513-44af-9fe2-1911e08a4d1f.webp","lateral-izquierdo_0f0ebf78-0a80-4b6d-b0f3-51f5ec667916.webp"],["lateral-derecho_cd550f1f-592f-49e4-9286-a153b7d1f9a8.webp","frontal_08221dc5-1545-422c-ba83-093baceb7253.webp","trasera_ff44c3e6-7a8b-437f-a6da-2bf8f36a86d2.webp","lateral-izquierdo_2d6d24d5-e9e8-4bcb-b1b4-83edf170ea35.webp"],["lateral_53de2a3f-b163-4c09-94cf-1743debb220f.webp","frontal_70a1b5a3-c7a6-42b0-ab27-4de0787b9d09.webp"],["frontal_943b7a29-8275-407c-88a6-7079e5abb0b1.webp","lateral-derecho_8ab69d94-a5fc-4326-bba1-79fbe725925f.webp","trasera_fe652b7b-82ae-4ff2-bc3d-6b44081ae987.webp","lateral-izquierdo_ded81672-6c67-4583-a711-da0e89080510.webp"],["Foto-007.webp","Foto-010.webp","Foto-013.webp"],["Foto-087.webp","Foto-086.webp","Foto-089.webp","Foto-088.webp","Foto-090.webp"],["Foto-040.webp","Foto-041.webp","Foto-038.webp","Foto-039.webp"],["Foto-093.webp","Foto-094.webp","Foto-095.webp","Foto-092.webp"]];
+const SIZES_SHOE=[38,39,40,41,42,43,44];
+const BRANDS=[['LOUIS VUITTON','Louis Vuitton'],['NEW BALANCE','New Balance'],['NIKE','Nike'],['JORDAN','Jordan'],['ADIDAS','Adidas'],['PUMA','Puma'],['VANS','Vans'],['BAPE','Bape'],['ON ','On']];
+const brandOf=n=>{const u=n.toUpperCase()+' ';for(const [k,v] of BRANDS)if(u.startsWith(k.endsWith(' ')?k:k+' '))return v;return 'Otras marcas'};
+const PRODUCTS=RAW.map(([n,f],i)=>({id:'p'+i,n:n.replace(/\s+II$/,''),c:brandOf(n),p:195000,old:0,tag:'',tallas:SIZES_SHOE,
+  d:n.replace(/\s+II$/,'')+' para hombre. Tenis de estilo urbano, cómodos para todo el día y listos para estrenar en Navidad. Pregunta por la talla que necesitas.',
+  fotos:(()=>{const g=GAL[i].filter(x=>x!==f);return [f,...g].map(x=>IMG+x+'?width=800')})()}));
+const REVIEWS = [
+  {n:'Nombre del cliente',city:'Ciudad',s:5,t:'Escribe aquí el comentario real de un cliente de T-Niss.',ex:true},
+  {n:'Nombre del cliente',city:'Ciudad',s:5,t:'Reemplaza estas tarjetas por reseñas reales o capturas de tus chats de WhatsApp.',ex:true},
+  {n:'Nombre del cliente',city:'Ciudad',s:5,t:'Cuando pongas reseñas reales, quita la etiqueta de ejemplo.',ex:true}
+];
+/* ===================================== */
+
+const $=s=>document.querySelector(s);
+const cop=n=>'$'+n.toLocaleString('es-CO');
+const _n={};PRODUCTS.forEach(p=>_n[p.c]=(_n[p.c]||0)+1);
+const CATS=['Todos',...Object.keys(_n).sort((a,b)=>(a==='Otras marcas')-(b==='Otras marcas')||_n[b]-_n[a])];
+let cat='Todos',query='',cur=null,size=null,shown=48;
+const wa=msg=>`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;
+
+function ph(label,i,n){
+  const g=['#e9e9e6','#dcdcd8','#f4f4f2','#cfcfcb'][i%4];
+  const svg=`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><rect width="400" height="400" fill="${g}"/>
+  <g fill="none" stroke="#0a0a0a" stroke-width="6" stroke-linejoin="round" transform="rotate(${[0,-6,4,0][i%4]} 200 210)">
+  <path d="M60 250 L60 210 Q60 190 85 186 L140 176 Q160 150 190 158 L230 190 Q300 196 335 224 Q352 238 346 256 L346 268 L60 268 Z"/>
+  <path d="M60 268 L346 268" stroke-width="12"/><path d="M150 196 L172 214 M178 186 L198 206" stroke-width="4"/></g>
+  <text x="200" y="330" text-anchor="middle" font-family="Arial Narrow,Arial" font-weight="700" font-size="20" letter-spacing="4" fill="#0a0a0a">FOTO ${i+1} · ${['LATERAL','FRENTE','SUELA','DETALLE'][i%4]}</text>
+  <text x="200" y="356" text-anchor="middle" font-family="Arial" font-size="13" fill="#6b6b68">${label.replace(/&/g,'&amp;').replace(/</g,'&lt;')}</text></svg>`;
+  return 'data:image/svg+xml;utf8,'+encodeURIComponent(svg);
+}
+const photos=p=>p.fotos.length?p.fotos:[0,1,2,3].map(i=>ph(p.n,i));
+
+function fb(img,id,i){img.onerror=null;const p=PRODUCTS.find(x=>x.id===id);img.src=ph(p.n,i);img.classList.add('fallback')}
+function esc(s){return s.replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]))}
+
+function renderFilters(){
+  const html=CATS.map(c=>`<button class="chip" aria-pressed="${c===cat}" data-c="${c}">${c}</button>`).join('');
+  $('#filters').innerHTML=html;
+  $('#topcats').innerHTML=CATS.filter(c=>c!=='Todos').slice(0,4).map(c=>`<button class="chip" aria-pressed="${c===cat}" data-c="${c}">${c}</button>`).join('');
+}
+let lastN=0,lastKey='';
+function renderGrid(){
+  const list=PRODUCTS.filter(p=>(cat==='Todos'||p.c===cat)&&p.n.toLowerCase().includes(query.toLowerCase()));
+  const key=cat+'|'+query,keep=(key===lastKey)?lastN:0;
+  $('#grid').classList.add('anim');
+  $('#grid').innerHTML=list.slice(0,shown).map((p,ix)=>`<button class="card${ix>=keep?' new':''}" style="--i:${Math.min(ix-keep,11)}" data-id="${p.id}" aria-label="${esc(p.n)}, ${cop(p.p)}">
+    <div class="ph"><img src="${photos(p)[0]}" alt="${esc(p.n)}" loading="lazy" onerror="fb(this,'${p.id}',0)">${p.tag?`<span class="tag">${esc(p.tag)}</span>`:''}${p.fotos.length>1?`<img class="alt" src="${p.fotos[1]}" alt="" loading="lazy" onerror="this.remove()">`:''}${p.fotos.length?'':'<span class="ex">Foto de ejemplo</span>'}<span class="qv">Ver y pedir</span></div>
+    <h3>${esc(p.n)}</h3><div class="cat">${p.c}</div>
+    <div class="price">${cop(p.p)}${p.old?`<s>${cop(p.old)}</s>`:''}</div></button>`).join('');
+  $('#empty').hidden=list.length>0;
+  $('#more').hidden=list.length<=shown;
+  $('#more').textContent='Ver más modelos ('+(list.length-shown)+' restantes)';
+  $('#count').textContent=list.length+' modelos';
+  lastN=Math.min(list.length,shown);lastKey=key;
+}
+function setCat(c){cat=c;shown=48;renderFilters();renderGrid()}
+document.addEventListener('click',e=>{
+  const ch=e.target.closest('[data-c]');
+  if(ch){setCat(ch.dataset.c);if(ch.closest('header'))$('#catalogo').scrollIntoView({behavior:'smooth'});return}
+  const cd=e.target.closest('.card');
+  if(cd)openModal(PRODUCTS.find(p=>p.id===cd.dataset.id));
+});
+$('#q').addEventListener('input',e=>{query=e.target.value;shown=48;renderGrid()});
+$('#more').addEventListener('click',()=>{shown+=48;renderGrid()});
+
+let lastFocus=null;
+function openModal(p){
+  cur=p;size=null;lastFocus=document.activeElement;
+  $('#mCat').textContent=p.c;$('#mTitle').textContent=p.n;
+  $('#mPrice').innerHTML=cop(p.p)+(p.old?`<s>${cop(p.old)}</s>`:'');
+  $('#mDesc').textContent=p.d;$('#mHint').textContent='';
+  const ph_=photos(p);
+  $('#mSlides').innerHTML=ph_.map((s,i)=>`<div class="slide"><img src="${s}" alt="${esc(p.n)} foto ${i+1}" onerror="fb(this,'${p.id}',${i})"></div>`).join('');
+  $('#mSlides').scrollLeft=0;
+  $('#mDots').innerHTML=ph_.map((_,i)=>`<i class="${i?'':'on'}"></i>`).join('');
+  const hasSize=p.tallas.length>0;
+  $('#mSizes').previousElementSibling.hidden=!hasSize;$('#mSizes').hidden=!hasSize;
+  $('#mSizes').innerHTML=p.tallas.map(t=>`<button type="button" aria-pressed="false" data-s="${t}">${t}</button>`).join('');
+  updateWa();
+  $('#modal').hidden=false;document.body.style.overflow='hidden';$('#mClose').focus();
+}
+function closeModal(){$('#modal').hidden=true;document.body.style.overflow='';if(lastFocus)lastFocus.focus()}
+function updateWa(){
+  const link=location.href.split('#')[0];
+  const msg=`Hola T-Niss, quiero pedir:\n• ${cur.n}\n• ${cur.tallas.length?'Talla: '+(size||'(por confirmar)'):'Accesorio'}\n• Precio: ${cop(cur.p)}\nMis datos de envío: nombre, ciudad y dirección.`;
+  $('#mWa').href=wa(msg);
+}
+$('#mSizes').addEventListener('click',e=>{
+  const b=e.target.closest('[data-s]');if(!b)return;
+  size=b.dataset.s;$('#mHint').textContent='';
+  [...$('#mSizes').children].forEach(x=>x.setAttribute('aria-pressed',x===b));updateWa();
+});
+$('#mWa').addEventListener('click',e=>{
+  if(cur.tallas.length&&!size){e.preventDefault();$('#mHint').textContent='Elige tu talla para continuar.'}
+});
+$('#mClose').addEventListener('click',closeModal);
+$('#modal').addEventListener('click',e=>{if(e.target.id==='modal')closeModal()});
+document.addEventListener('keydown',e=>{
+  if($('#modal').hidden)return;
+  if(e.key==='Escape')closeModal();
+  if(e.key==='ArrowRight')gal(1);if(e.key==='ArrowLeft')gal(-1);
+});
+function gal(d){const s=$('#mSlides');s.scrollTo({left:s.scrollLeft+d*s.clientWidth,behavior:'smooth'})}
+$('#gNext').onclick=()=>gal(1);$('#gPrev').onclick=()=>gal(-1);
+$('#mSlides').addEventListener('scroll',()=>{
+  const s=$('#mSlides'),i=Math.round(s.scrollLeft/s.clientWidth);
+  [...$('#mDots').children].forEach((d,k)=>d.classList.toggle('on',k===i));
+});
+
+/* contenido fijo */
+$('#promo').textContent=CONFIG.promo;
+const t=CONFIG.tape.join(' ✦ ')+' ✦ ';$('#tape').textContent=t.repeat(6);
+{const t2=['Streetwear','Navidad','Hombre','Liquidación','Tenis de moda','Colombia'].join(' ✦ ')+' ✦ ';$('#tape2').textContent=t2.repeat(8)}
+const hello=wa('Hola T-Niss, quiero información del catálogo de hombre.');
+['#heroWa','#waFloat'].forEach(s=>$(s).href=hello);
+$('#waText').textContent='+'+CONFIG.whatsapp.replace(/^57/,'57 ');
+$('#revs').innerHTML=REVIEWS.map(r=>`<div class="rev">${r.ex?'<span class="badge">Ejemplo</span>':''}
+  <div class="st" aria-label="${r.s} de 5">${'★'.repeat(r.s)}${'☆'.repeat(5-r.s)}</div>
+  <p>${esc(r.t)}</p><div class="who">${esc(r.n)} · ${esc(r.city)}</div></div>`).join('');
+$('#logo').addEventListener('click',e=>{e.preventDefault();window.scrollTo({top:0,behavior:'smooth'})});
+renderFilters();renderGrid();
+[['#hc1','p0'],['#hc2','p15'],['#hc3','p21']].forEach(([sel,id])=>{const p=PRODUCTS.find(x=>x.id===id),im=$(sel);im.onerror=()=>fb(im,id,0);im.src=p.fotos[0];im.alt=p.n});
+
+
+
+/* ===== bolsa ===== */
+let BAG=[];try{BAG=JSON.parse(localStorage.getItem('tn_bag_men')||'[]').filter(i=>PRODUCTS.some(p=>p.id===i.id))}catch(e){BAG=[]}
+const saveBag=()=>{try{localStorage.setItem('tn_bag_men',JSON.stringify(BAG))}catch(e){}};
+const prod=id=>PRODUCTS.find(p=>p.id===id);
+const bagTotal=()=>BAG.reduce((a,i)=>a+prod(i.id).p*i.q,0);
+function toast(t){const e=$('#toast');e.textContent=t;e.hidden=false;e.style.animation='none';void e.offsetWidth;e.style.animation='';clearTimeout(toast.t);toast.t=setTimeout(()=>e.hidden=true,2200)}
+function renderBag(){
+  const n=BAG.reduce((a,i)=>a+i.q,0);$('#bagN').textContent=n;$('#bagN').hidden=!n;
+  $('#bagFoot').hidden=!BAG.length;
+  $('#bagList').innerHTML=BAG.length?BAG.map((i,k)=>{const p=prod(i.id);return `<div class="bi"><img src="${p.fotos[0]}" alt="" onerror="fb(this,'${p.id}',0)"><div><b>${esc(p.n)}</b><small>${i.s?'Talla '+i.s:'Sin talla'}</small><div class="qty"><button data-q="-1" data-k="${k}" aria-label="Quitar uno">−</button><span>${i.q}</span><button data-q="1" data-k="${k}" aria-label="Agregar uno">+</button></div></div><div class="pr">${cop(p.p*i.q)}<button class="rm" data-rm="${k}">Quitar</button></div></div>`}).join(''):'<div class="bagempty">Tu bolsa está vacía. Elige un modelo del catálogo y agrégalo con su talla.</div>';
+  $('#bagTotal').textContent=cop(bagTotal());saveBag();
+}
+function openBag(){$('#bag').hidden=false;document.body.style.overflow='hidden';renderBag()}
+function closeBag(){$('#bag').hidden=true;document.body.style.overflow=$('#modal').hidden?'':'hidden'}
+$('#bagBtn').onclick=openBag;$('#bagClose').onclick=closeBag;$('#bagScrim').onclick=closeBag;
+$('#bagList').addEventListener('click',e=>{
+  const q=e.target.closest('[data-q]'),r=e.target.closest('[data-rm]');
+  if(q){const i=BAG[+q.dataset.k];i.q+=+q.dataset.q;if(i.q<1)BAG.splice(+q.dataset.k,1);renderBag()}
+  if(r){BAG.splice(+r.dataset.rm,1);renderBag()}
+});
+$('#bagClear').onclick=()=>{BAG=[];renderBag()};
+$('#mAdd').addEventListener('click',()=>{
+  if(cur.tallas.length&&!size){$('#mHint').textContent='Elige tu talla para continuar.';return}
+  const s_=cur.tallas.length?size:'';const it=BAG.find(i=>i.id===cur.id&&i.s===s_);
+  if(it)it.q++;else BAG.push({id:cur.id,s:s_,q:1});
+  renderBag();closeModal();toast('Agregado a la bolsa');
+  const b=$('#bagBtn');b.classList.remove('bump');void b.offsetWidth;b.classList.add('bump');
+});
+$('#bagSend').addEventListener('click',e=>{
+  const v=id=>$(id).value.trim(),err=$('#bagErr');
+  if(!BAG.length){e.preventDefault();return}
+  if(!v('#bfName')||!v('#bfCity')||!v('#bfAddr')||!v('#bfPay')){e.preventDefault();err.textContent='Completa nombre, ciudad, dirección y forma de pago.';return}
+  err.textContent='';
+  const lines=BAG.map((i,k)=>{const p=prod(i.id);return `${k+1}) ${p.n} · ${i.s?'Talla '+i.s:'Sin talla'} · x${i.q} · ${cop(p.p*i.q)}`}).join('\n');
+  const msg=`Hola T-Niss, quiero hacer este pedido:\n${lines}\nTotal: ${cop(bagTotal())}\n\nNombre: ${v('#bfName')}\nCiudad: ${v('#bfCity')}\nDirección: ${v('#bfAddr')}\nPago: ${v('#bfPay')}`;
+  $('#bagSend').href=wa(msg);
+});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('#bag').hidden)closeBag()});
+renderBag();
+
+/* ===== horario ===== */
+CONFIG.hours={from:8,to:20,closed:[0]};
+(function(){
+  const d=new Date(Date.now()-5*3600e3),h=d.getUTCHours()+d.getUTCMinutes()/60,H=CONFIG.hours;
+  const open=!H.closed.includes(d.getUTCDay())&&h>=H.from&&h<H.to;
+  $('#promo').innerHTML='<span class="dot'+(open?'':' off')+'"></span>'+(open?'Abierto ahora':'Cerrado, te respondemos desde las '+H.from+' a. m.')+' · '+esc(CONFIG.promo);
+  $('#hoursTxt').textContent='Lunes a sábado, '+H.from+' a. m. a '+(H.to-12)+' p. m.';
+})();
+$('#revWa').href=wa('Hola T-Niss, quiero compartir mi foto y mi opinión de mi compra.');
+
+/* ===== animaciones al scroll ===== */
+(function(){
+  const m=$('#manifesto');
+  m.innerHTML=m.textContent.split(' ').map(w=>`<span class="w">${w}</span>`).join(' ');
+  const ws=[...m.querySelectorAll('.w')];
+  const reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function paint(){
+    const r=m.getBoundingClientRect(),vh=innerHeight;
+    const p=Math.min(1,Math.max(0,(vh*0.85-r.top)/(r.height+vh*0.25)));
+    ws.forEach((w,i)=>w.classList.toggle('on',reduce||p>=(i+1)/ws.length*0.98));
+  }
+  addEventListener('scroll',paint,{passive:true});addEventListener('resize',paint);paint();
+  const els=[...document.querySelectorAll('[data-r]')];
+  if('IntersectionObserver' in window){
+    const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+    els.forEach(el=>io.observe(el));
+  }else els.forEach(el=>el.classList.add('in'));
+  setTimeout(()=>els.forEach(el=>el.classList.add('in')),6000);
+  /* cabecera que se esconde al bajar */
+  const hd=document.querySelector('header.top');let ly=scrollY;
+  addEventListener('scroll',()=>{const y=scrollY;hd.classList.toggle('away',y>ly&&y>220);ly=y},{passive:true});
+  /* collage que sigue al cursor */
+  const hero=document.querySelector('.hero');
+  if(!reduce&&matchMedia('(hover:hover)').matches)hero.addEventListener('mousemove',e=>{
+    const r=hero.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;
+    document.querySelectorAll('.cp').forEach((c,i)=>{const k=[16,-12,10][i];c.style.setProperty('--tx',x*k+'px');c.style.setProperty('--ty',y*k+'px')});
+  });
+})();
+
+/* pantalla de carga */
+(function(){
+  const pre=$('#pre');$('#preLogo').src=document.querySelector('#logo img').src;
+  const t0=Date.now();let gone=false;
+  const done=()=>{if(gone)return;gone=true;document.body.classList.add('go');pre.classList.add('out');setTimeout(()=>pre.remove(),700)};
+  const go=()=>setTimeout(done,Math.max(0,2500-(Date.now()-t0)));
+  if(document.readyState==='complete')go();else addEventListener('load',go);
+  setTimeout(done,4500);
+})();
+/* nieve sutil */
+(function(){
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+  const c=$('#snow'),x=c.getContext('2d');let w,h,f=[];
+  function size_(){w=c.width=innerWidth;h=c.height=innerHeight}
+  size_();addEventListener('resize',size_);
+  const N=Math.min(70,Math.floor(innerWidth/16));
+  for(let i=0;i<N;i++)f.push({x:Math.random()*w,y:Math.random()*h,r:Math.random()*2.2+.8,v:Math.random()*.7+.3,s:Math.random()*Math.PI*2});
+  function tick(){
+    x.clearRect(0,0,w,h);
+    for(const a of f){
+      a.y+=a.v;a.s+=.01;a.x+=Math.sin(a.s)*.4;
+      if(a.y>h){a.y=-5;a.x=Math.random()*w}
+      x.beginPath();x.arc(a.x,a.y,a.r,0,7);
+      x.fillStyle='rgba(255,255,255,.95)';x.strokeStyle='rgba(0,0,0,.35)';x.lineWidth=.8;x.fill();x.stroke();
+    }
+    requestAnimationFrame(tick);
+  }
+  tick();
+})();
+</script>
+
+</body>
+</html>
